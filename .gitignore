@@ -1,0 +1,29 @@
+# --- Data (2.8 GB raw + 0.8 GB GloVe; rebuild with src/download_data.py + src/prepare_data.py) ---
+data/raw/
+data/processed/
+
+# --- Model weights (large; retrain with the scripts) ---
+*.pt
+*.bin
+*.safetensors
+checkpoints/
+
+# --- Run logs at the top of outputs/ (per-model train.log files ARE kept) ---
+outputs/*.log
+
+# --- Private notes (instructor feedback) ---
+docs/professor_feedback_notes.md
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+
+# --- OS / editors ---
+.DS_Store
+.vscode/
+.idea/

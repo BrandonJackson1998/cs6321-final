@@ -1,0 +1,44 @@
+{
+  "model": "distilbert_topic_only",
+  "checkpoint": "distilbert-base-uncased",
+  "column": "topic_only",
+  "config": {
+    "epochs": 3,
+    "lr": 3e-05,
+    "batch_size": 32,
+    "max_len": 128,
+    "seed": 42
+  },
+  "train_seconds": 653.9,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.9059,
+      "val_acc": 0.4025
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.442,
+      "val_acc": 0.4361
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.2192,
+      "val_acc": 0.4282
+    }
+  ],
+  "val": {
+    "accuracy": 0.4361,
+    "macro_f1": 0.4333,
+    "mean_decades_off": 1.229,
+    "within_1_decade": 0.7368,
+    "n": 2800
+  },
+  "test": {
+    "accuracy": 0.4157,
+    "macro_f1": 0.4131,
+    "mean_decades_off": 1.296,
+    "within_1_decade": 0.7179,
+    "n": 2800
+  }
+}

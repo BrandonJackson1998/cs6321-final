@@ -1,0 +1,77 @@
+{
+  "unigram": {
+    "lambdas": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "val_perplexity_own_decade": 742.3,
+    "val_acc": 0.3868,
+    "test": {
+      "accuracy": 0.3875,
+      "macro_f1": 0.3868,
+      "mean_decades_off": 1.496,
+      "within_1_decade": 0.68,
+      "n": 2800
+    }
+  },
+  "bigram_interp": {
+    "lambdas": [
+      0.3,
+      0.7,
+      0.0
+    ],
+    "val_perplexity_own_decade": 323.4,
+    "val_acc": 0.4182,
+    "test": {
+      "accuracy": 0.4275,
+      "macro_f1": 0.4286,
+      "mean_decades_off": 1.194,
+      "within_1_decade": 0.7432,
+      "n": 2800
+    }
+  },
+  "trigram_interp": {
+    "lambdas": [
+      0.7,
+      0.1,
+      0.2
+    ],
+    "val_perplexity_own_decade": 311.3,
+    "val_acc": 0.4407,
+    "test": {
+      "accuracy": 0.4489,
+      "macro_f1": 0.4512,
+      "mean_decades_off": 1.131,
+      "within_1_decade": 0.7518,
+      "n": 2800
+    }
+  },
+  "bigram_add1": {
+    "val_perplexity_own_decade": 5583.3,
+    "val_acc": 0.4225,
+    "test": {
+      "accuracy": 0.4336,
+      "macro_f1": 0.4297,
+      "mean_decades_off": 1.396,
+      "within_1_decade": 0.7207,
+      "n": 2800
+    }
+  },
+  "trigram_pp_tuned": {
+    "lambdas": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "val_perplexity_own_decade": 288.7,
+    "val_acc": 0.4311,
+    "test": {
+      "accuracy": 0.4411,
+      "macro_f1": 0.4426,
+      "mean_decades_off": 1.137,
+      "within_1_decade": 0.7529,
+      "n": 2800
+    }
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "0": {
+    "most_frequent": [
+      "new",
+      "city",
+      "state",
+      "york",
+      "committee",
+      "hold",
+      "bill",
+      "house",
+      "meeting",
+      "party"
+    ],
+    "most_distinctive": [
+      "city",
+      "state",
+      "new",
+      "york",
+      "committee",
+      "bill",
+      "party",
+      "hold",
+      "meeting",
+      "house"
+    ]
+  },
+  "1": {
+    "most_frequent": [
+      "new",
+      "york",
+      "times",
+      "school",
+      "editor",
+      "university",
+      "college",
+      "art",
+      "hall",
+      "music"
+    ],
+    "most_distinctive": [
+      "times",
+      "school",
+      "editor",
+      "new",
+      "york",
+      "university",
+      "art",
+      "college",
+      "hall",
+      "music"
+    ]
+  },
+  "2": {
+    "most_frequent": [
+      "die",
+      "late",
+      "home",
+      "daughter",
+      "son",
+      "john",
+      "wife",
+      "friend",
+      "family",
+      "love"
+    ],
+    "most_distinctive": [
+      "die",
+      "late",
+      "daughter",
+      "son",
+      "home",
+      "wife",
+      "friend",
+      "robert",
+      "love",
+      "bear"
+    ]
+  },
+  "3": {
+    "most_frequent": [
+      "court",
+      "case",
+      "judge",
+      "charge",
+      "supreme",
+      "trial",
+      "justice",
+      "district",
+      "commissioner",
+      "law"
+    ],
+    "most_distinctive": [
+      "court",
+      "case",
+      "judge",
+      "supreme",
+      "trial",
+      "justice",
+      "charge",
+      "file",
+      "commissioner",
+      "suit"
+    ]
+  },
+  "4": {
+    "most_frequent": [
+      "united",
+      "president",
+      "washington",
+      "states",
+      "american",
+      "government",
+      "war",
+      "country",
+      "general",
+      "london"
+    ],
+    "most_distinctive": [
+      "united",
+      "president",
+      "states",
+      "washington",
+      "american",
+      "government",
+      "war",
+      "london",
+      "country",
+      "general"
+    ]
+  },
+  "5": {
+    "most_frequent": [
+      "street",
+      "morning",
+      "evening",
+      "place",
+      "man",
+      "afternoon",
+      "west",
+      "church",
+      "police",
+      "avenue"
+    ],
+    "most_distinctive": [
+      "street",
+      "morning",
+      "evening",
+      "place",
+      "west",
+      "church",
+      "afternoon",
+      "avenue",
+      "police",
+      "brooklyn"
+    ]
+  },
+  "6": {
+    "most_frequent": [
+      "good",
+      "night",
+      "come",
+      "know",
+      "old",
+      "play",
+      "season",
+      "man",
+      "game",
+      "life"
+    ],
+    "most_distinctive": [
+      "good",
+      "play",
+      "come",
+      "season",
+      "know",
+      "game",
+      "win",
+      "little",
+      "life",
+      "night"
+    ]
+  },
+  "7": {
+    "most_frequent": [
+      "long",
+      "leave",
+      "island",
+      "arrive",
+      "new",
+      "line",
+      "mile",
+      "san",
+      "railroad",
+      "car"
+    ],
+    "most_distinctive": [
+      "leave",
+      "long",
+      "island",
+      "arrive",
+      "line",
+      "mile",
+      "san",
+      "ship",
+      "train",
+      "water"
+    ]
+  },
+  "8": {
+    "most_frequent": [
+      "net",
+      "assembly",
+      "share",
+      "cleveland",
+      "earn",
+      "loss",
+      "japan",
+      "invite",
+      "walter",
+      "relative"
+    ],
+    "most_distinctive": [
+      "assembly",
+      "earn",
+      "cleveland",
+      "net",
+      "invite",
+      "walter",
+      "japan",
+      "democrat",
+      "jean",
+      "democrats"
+    ]
+  },
+  "9": {
+    "most_frequent": [
+      "company",
+      "report",
+      "business",
+      "new",
+      "bank",
+      "stock",
+      "market",
+      "price",
+      "chicago",
+      "large"
+    ],
+    "most_distinctive": [
+      "company",
+      "business",
+      "bank",
+      "stock",
+      "market",
+      "price",
+      "report",
+      "increase",
+      "chicago",
+      "cent"
+    ]
+  }
+}

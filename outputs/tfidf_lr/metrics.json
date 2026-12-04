@@ -1,0 +1,19 @@
+{
+  "model": "tfidf_lr",
+  "C": 2,
+  "vocab_size": 272743,
+  "val": {
+    "accuracy": 0.4832,
+    "macro_f1": 0.4806,
+    "mean_decades_off": 1.218,
+    "within_1_decade": 0.7664,
+    "n": 2800
+  },
+  "test": {
+    "accuracy": 0.4718,
+    "macro_f1": 0.4697,
+    "mean_decades_off": 1.23,
+    "within_1_decade": 0.7539,
+    "n": 2800
+  }
+}

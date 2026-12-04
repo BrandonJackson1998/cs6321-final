@@ -1,0 +1,68 @@
+{
+  "as_is": {
+    "label": "As used (all tokens)",
+    "vocab": 272743,
+    "test": {
+      "accuracy": 0.4718,
+      "macro_f1": 0.4697,
+      "mean_decades_off": 1.23,
+      "within_1_decade": 0.7539,
+      "n": 2800
+    }
+  },
+  "no_punct": {
+    "label": "Punctuation removed",
+    "vocab": 262279,
+    "test": {
+      "accuracy": 0.4389,
+      "macro_f1": 0.4375,
+      "mean_decades_off": 1.33,
+      "within_1_decade": 0.7357,
+      "n": 2800
+    }
+  },
+  "no_stop": {
+    "label": "Stopwords removed",
+    "vocab": 207909,
+    "test": {
+      "accuracy": 0.4589,
+      "macro_f1": 0.4563,
+      "mean_decades_off": 1.355,
+      "within_1_decade": 0.7354,
+      "n": 2800
+    }
+  },
+  "stem": {
+    "label": "Porter stemming",
+    "vocab": 248255,
+    "test": {
+      "accuracy": 0.4793,
+      "macro_f1": 0.4772,
+      "mean_decades_off": 1.208,
+      "within_1_decade": 0.76,
+      "n": 2800
+    }
+  },
+  "lemma": {
+    "label": "spaCy lemmatization",
+    "vocab": 251195,
+    "test": {
+      "accuracy": 0.4775,
+      "macro_f1": 0.4755,
+      "mean_decades_off": 1.168,
+      "within_1_decade": 0.7636,
+      "n": 2800
+    }
+  },
+  "full_l1": {
+    "label": "Full L1 pipeline (no punct, no stop, lemma)",
+    "vocab": 191592,
+    "test": {
+      "accuracy": 0.4429,
+      "macro_f1": 0.4396,
+      "mean_decades_off": 1.468,
+      "within_1_decade": 0.7161,
+      "n": 2800
+    }
+  }
+}

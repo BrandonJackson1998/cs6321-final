@@ -1,0 +1,92 @@
+[
+  {
+    "per_decade": 500,
+    "train_size": 7000,
+    "tfidf_lr": {
+      "accuracy": 0.3482,
+      "macro_f1": 0.3476,
+      "mean_decades_off": 1.771,
+      "within_1_decade": 0.6507,
+      "n": 2800
+    },
+    "bilstm_glove": {
+      "accuracy": 0.3286,
+      "macro_f1": 0.3212,
+      "mean_decades_off": 1.62,
+      "within_1_decade": 0.6486,
+      "n": 2800
+    }
+  },
+  {
+    "per_decade": 1000,
+    "train_size": 14000,
+    "tfidf_lr": {
+      "accuracy": 0.38,
+      "macro_f1": 0.3788,
+      "mean_decades_off": 1.569,
+      "within_1_decade": 0.6879,
+      "n": 2800
+    },
+    "bilstm_glove": {
+      "accuracy": 0.3607,
+      "macro_f1": 0.3575,
+      "mean_decades_off": 1.501,
+      "within_1_decade": 0.6871,
+      "n": 2800
+    }
+  },
+  {
+    "per_decade": 2000,
+    "train_size": 28000,
+    "tfidf_lr": {
+      "accuracy": 0.4246,
+      "macro_f1": 0.4232,
+      "mean_decades_off": 1.346,
+      "within_1_decade": 0.73,
+      "n": 2800
+    },
+    "bilstm_glove": {
+      "accuracy": 0.3879,
+      "macro_f1": 0.3833,
+      "mean_decades_off": 1.316,
+      "within_1_decade": 0.7246,
+      "n": 2800
+    }
+  },
+  {
+    "per_decade": 5000,
+    "train_size": 70000,
+    "tfidf_lr": {
+      "accuracy": 0.4704,
+      "macro_f1": 0.4686,
+      "mean_decades_off": 1.192,
+      "within_1_decade": 0.7621,
+      "n": 2800
+    },
+    "bilstm_glove": {
+      "accuracy": 0.4582,
+      "macro_f1": 0.4551,
+      "mean_decades_off": 1.166,
+      "within_1_decade": 0.7696,
+      "n": 2800
+    }
+  },
+  {
+    "per_decade": 7000,
+    "train_size": 98000,
+    "tfidf_lr": {
+      "accuracy": 0.4914,
+      "macro_f1": 0.4894,
+      "mean_decades_off": 1.126,
+      "within_1_decade": 0.7757,
+      "n": 2800
+    },
+    "bilstm_glove": {
+      "accuracy": 0.4782,
+      "macro_f1": 0.4738,
+      "mean_decades_off": 1.026,
+      "within_1_decade": 0.7939,
+      "n": 2800
+    }
+  }
+]

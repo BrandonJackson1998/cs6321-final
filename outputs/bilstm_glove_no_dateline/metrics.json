@@ -1,0 +1,69 @@
+{
+  "model": "bilstm_glove_no_dateline",
+  "column": "no_dateline",
+  "embeddings": "glove",
+  "params": 4639702,
+  "glove_coverage": 0.9209,
+  "train_seconds": 321.2,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.9165,
+      "val_acc": 0.3511
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.5278,
+      "val_acc": 0.3886
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.3168,
+      "val_acc": 0.4054
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.1287,
+      "val_acc": 0.4136
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.9638,
+      "val_acc": 0.4136
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.8176,
+      "val_acc": 0.4214
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.696,
+      "val_acc": 0.4118
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.5934,
+      "val_acc": 0.4082
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.5122,
+      "val_acc": 0.4057
+    }
+  ],
+  "val": {
+    "accuracy": 0.4214,
+    "macro_f1": 0.419,
+    "mean_decades_off": 1.302,
+    "within_1_decade": 0.7182,
+    "n": 2800
+  },
+  "test": {
+    "accuracy": 0.4332,
+    "macro_f1": 0.4309,
+    "mean_decades_off": 1.22,
+    "within_1_decade": 0.7293,
+    "n": 2800
+  }
+}

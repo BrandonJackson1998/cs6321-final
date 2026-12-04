@@ -1,0 +1,59 @@
+{
+  "model": "bilstm_glove",
+  "column": "text",
+  "embeddings": "glove",
+  "params": 4658702,
+  "glove_coverage": 0.9209,
+  "train_seconds": 256.6,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.8049,
+      "val_acc": 0.4036
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.3996,
+      "val_acc": 0.445
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.2065,
+      "val_acc": 0.4561
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.0359,
+      "val_acc": 0.4579
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.8785,
+      "val_acc": 0.4554
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.7463,
+      "val_acc": 0.4486
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.6249,
+      "val_acc": 0.4411
+    }
+  ],
+  "val": {
+    "accuracy": 0.4579,
+    "macro_f1": 0.4507,
+    "mean_decades_off": 1.179,
+    "within_1_decade": 0.7579,
+    "n": 2800
+  },
+  "test": {
+    "accuracy": 0.4714,
+    "macro_f1": 0.4655,
+    "mean_decades_off": 1.069,
+    "within_1_decade": 0.7771,
+    "n": 2800
+  }
+}

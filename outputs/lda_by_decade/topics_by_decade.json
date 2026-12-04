@@ -1,0 +1,3166 @@
+{
+  "1850": [
+    {
+      "topic": 5,
+      "share": 0.1948,
+      "most_frequent": [
+        "new",
+        "york",
+        "city",
+        "times",
+        "editor",
+        "friend",
+        "daily",
+        "morning"
+      ],
+      "most_distinctive": [
+        "york",
+        "new",
+        "times",
+        "editor",
+        "city",
+        "friend",
+        "daily",
+        "attend"
+      ],
+      "examples": [
+        "To the Editor of the New-York Daily Times: SIR: I beg to call your attention to unnecessary delay which occurs in for warding letters and Newspapers from New-York to this place, occasioned, as I under",
+        "To the Editor of the New York Daily Times: The address of the Ladies' Home Missionary Society of the Methodist Episcopal Church, as read at Metropolitan Hall, Friday evening, MONTH NUM, NUM, has the s"
+      ]
+    },
+    {
+      "topic": 3,
+      "share": 0.1868,
+      "most_frequent": [
+        "state",
+        "president",
+        "committee",
+        "bill",
+        "meeting",
+        "board",
+        "report",
+        "present"
+      ],
+      "most_distinctive": [
+        "president",
+        "committee",
+        "bill",
+        "state",
+        "board",
+        "meeting",
+        "senate",
+        "meet"
+      ],
+      "examples": [
+        "During yesterday forenoon, numerous citizens, without distinction of party, called on Mr. FILLMORE, at the Mills House, to pay their respects to him, and hail his Mills House, to pay their respects to",
+        "Report of the Select Committee on the Affairs of the American Art Union Mr. D. B. TAYLOR, from the Select Committee on the affairs of the American Art Union, appointed pursuant to the foregoing resolu"
+      ]
+    },
+    {
+      "topic": 0,
+      "share": 0.1865,
+      "most_frequent": [
+        "new",
+        "great",
+        "place",
+        "letter",
+        "city",
+        "take",
+        "follow",
+        "evening"
+      ],
+      "most_distinctive": [
+        "town",
+        "great",
+        "gentleman",
+        "go",
+        "place",
+        "write",
+        "college",
+        "new"
+      ],
+      "examples": [
+        "The following list consists of prominent Houses in the of Business. DRY GOODS. American and Foreign Sits. BOWEN, McNAMEE CO. (Imp. Job.) NUM Broadway Berlin Wool, Embroiders Silks, Fringes, Gimps, But",
+        "The following list consists of prominent Houses in each line of Business: DRY GOODS. American and Foreign Silks. BOWEN McNAMEE (Impt's and Job.) NUM Broadway. A. EDWARDS CO. (Impt's and Job.) NUM and "
+      ]
+    },
+    {
+      "topic": 2,
+      "share": 0.1749,
+      "most_frequent": [
+        "street",
+        "night",
+        "man",
+        "evening",
+        "morning",
+        "house",
+        "city",
+        "saturday"
+      ],
+      "most_distinctive": [
+        "street",
+        "night",
+        "man",
+        "lady",
+        "house",
+        "river",
+        "name",
+        "evening"
+      ],
+      "examples": [
+        "ARNOLD DOUGLAS having forced upon the country his plan for getting Slavery into Kansas, Mr. FREDERICK DOUGLAS announces his plan for keeping Slavery out of it. This plan in simply the settlement in Ka",
+        "The Express train which left Pittsburg on Wednesday evening ran against a rock which had fallen on the track east of Altona. The engine, tender, baggage car and one passenger car were thrown off the t"
+      ]
+    },
+    {
+      "topic": 4,
+      "share": 0.1578,
+      "most_frequent": [
+        "arrive",
+        "states",
+        "united",
+        "steamship",
+        "mail",
+        "port",
+        "bring",
+        "inst"
+      ],
+      "most_distinctive": [
+        "arrive",
+        "states",
+        "united",
+        "steamship",
+        "mail",
+        "port",
+        "liverpool",
+        "bring"
+      ],
+      "examples": [
+        "The steamship United States, Capt. BERRY, has arrived at this port in NUM days from Navy Bay, via Kingston, Jamaica. She brings ?NUM passengers; and San Francisco dates to the NUM MONTH, brought down ",
+        "The United States Mail steamer Baltic, from Liverpool, about NUM o'clock P. M., Wednesday, the NUM of MONTH, arrived at her dock yesterday morning about NUM o'clock. The British and North American Mai"
+      ]
+    },
+    {
+      "topic": 1,
+      "share": 0.0992,
+      "most_frequent": [
+        "mexico",
+        "city",
+        "great",
+        "receive",
+        "sale",
+        "railroad",
+        "press",
+        "government"
+      ],
+      "most_distinctive": [
+        "mexico",
+        "sale",
+        "press",
+        "market",
+        "england",
+        "stock",
+        "government",
+        "ult"
+      ],
+      "examples": [
+        "During the last fortnight, more activity has prevailed in our SUGAR Market, facilities for shipping having increased by more liberal supply of vessels, and planters having been more ready sellers, at ",
+        "EMPLOYMENT OF THE LABORING POOR. Alderman CHAUNCEY presented a lengthy memorial from Win. Smith Brown and others, in relation to the employment of a portion of our laboring population--idle and unempl"
+      ]
+    }
+  ],
+  "1860": [
+    {
+      "topic": 0,
+      "share": 0.121,
+      "most_frequent": [
+        "president",
+        "convention",
+        "state",
+        "member",
+        "committee",
+        "congress",
+        "general",
+        "house"
+      ],
+      "most_distinctive": [
+        "president",
+        "congress",
+        "member",
+        "convention",
+        "resolution",
+        "senate",
+        "committee",
+        "session"
+      ],
+      "examples": [
+        "The Board met pursuant to adjournment, in their Chamber, number seventeen City Hall. Present--J. Wilson Green, Esq., President in the Chair, and the following members; Councilment Keenan, Long. Stacom",
+        "Gov. PARKER to-day sent a message to both Houses inclosing a copy of the joint resolution passes by Congress in regard to the Constitutional Amendment to abolish slavery. In the Senate, Mr. SOOVEL mov"
+      ]
+    },
+    {
+      "topic": 3,
+      "share": 0.1154,
+      "most_frequent": [
+        "new",
+        "times",
+        "york",
+        "follow",
+        "editor",
+        "letter",
+        "paper",
+        "states"
+      ],
+      "most_distinctive": [
+        "times",
+        "editor",
+        "paper",
+        "new",
+        "york",
+        "letter",
+        "follow",
+        "journal"
+      ],
+      "examples": [
+        "The weekly statement of the public debt has been issued. It shows the aggregate of debt bearing interest in coin, to be $NUM; aggregate interest, $NUM. The aggregate of debt bearing interest in lawful",
+        "To the Editor of the New-York Times: The North American, for MONTH, has the following paragraph in review of \"Sherman's Life and Campaigns:\" \"The statement that Gen. HOWARD, in NUM, returned to the ar"
+      ]
+    },
+    {
+      "topic": 5,
+      "share": 0.1147,
+      "most_frequent": [
+        "great",
+        "party",
+        "state",
+        "government",
+        "question",
+        "country",
+        "come",
+        "people"
+      ],
+      "most_distinctive": [
+        "party",
+        "great",
+        "question",
+        "government",
+        "country",
+        "election",
+        "london",
+        "political"
+      ],
+      "examples": [
+        "The Democratic leaders make a great deal of noise about State rights. They affect to believe that the Republican party means to destroy them, and to convert the government into a consolidated unitary ",
+        "More interest is attached to the movements of the Navy at this point than of the Army. A single frigate and two or three gun boats are sufficient for the blockade here, thus leaving a large naval forc"
+      ]
+    },
+    {
+      "topic": 4,
+      "share": 0.1089,
+      "most_frequent": [
+        "receive",
+        "army",
+        "dispatch",
+        "rebel",
+        "report",
+        "state",
+        "bank",
+        "morning"
+      ],
+      "most_distinctive": [
+        "dispatch",
+        "bank",
+        "army",
+        "receive",
+        "rebel",
+        "fort",
+        "spanish",
+        "troop"
+      ],
+      "examples": [
+        "Last Thursday, a foraging party from Cumberland Gap encountered a party of rebels seven miles distant. A sharp skirmish ensued, in which the Federal loss was one killed and three wounded. The rebels w",
+        "We print this morning another and most clear and intelligent account of the great battle and Union victory of Sunday and Monday last on the Tennessee River. It is written by an eye-witness, to one of "
+      ]
+    },
+    {
+      "topic": 8,
+      "share": 0.106,
+      "most_frequent": [
+        "john",
+        "street",
+        "evening",
+        "city",
+        "brooklyn",
+        "thursday",
+        "church",
+        "friend"
+      ],
+      "most_distinctive": [
+        "john",
+        "brooklyn",
+        "street",
+        "residence",
+        "wife",
+        "thursday",
+        "family",
+        "friend"
+      ],
+      "examples": [
+        "FIFTH-AVENUE OPERA HOUSE. -- BUDWORTH'S Minstrels have taken the Fifth-avenue Opera House, adjoining the Fifth-avenue Hotel, and on Monday evening will open it for the season. The troupe comprises Mr.",
+        "BOYD--On Tuesday, MONTH NUM, of Bright's disease of the kidneys, SARAH ELIZA, eldest daughter of James and Sarah Boyd, in the NUM year of her age. The relatives and friends of the family are respectfu"
+      ]
+    },
+    {
+      "topic": 1,
+      "share": 0.1055,
+      "most_frequent": [
+        "meeting",
+        "hold",
+        "city",
+        "evening",
+        "new",
+        "board",
+        "committee",
+        "hall"
+      ],
+      "most_distinctive": [
+        "meeting",
+        "hold",
+        "board",
+        "hall",
+        "evening",
+        "commissioners",
+        "committee",
+        "city"
+      ],
+      "examples": [
+        "The Committee appointed on Tuesday night to take measures for the purpose of holding a mass meeting of the German Republicans of New-York in reference to the resignation of Gen. SIGEL, met again last ",
+        "THE PRESIDENT'S POLICY. The chief feature of the morning was the consideration by Mr. DAVIS, of New-York, of a series of well and cautiously-drawn series of resolutions indorsing the President's polic"
+      ]
+    },
+    {
+      "topic": 2,
+      "share": 0.0993,
+      "most_frequent": [
+        "street",
+        "fire",
+        "man",
+        "morning",
+        "mile",
+        "railroad",
+        "building",
+        "afternoon"
+      ],
+      "most_distinctive": [
+        "fire",
+        "street",
+        "mile",
+        "building",
+        "man",
+        "train",
+        "morning",
+        "shoot"
+      ],
+      "examples": [
+        "IN CENTRE-STREET. About NUM o'clock last evening, a fire broke out at No. NUM Centre-street, occupied as a brass finishing shop by BENNETT MOORE. The flames originated from a furnace, setting fire to ",
+        "Shortly after noon yesterday, a young man named JOHN R. GULLEN, employed in the office of his father, an ice-dealer, at No. NUM South Fifth-street, E. D., made a desperate attempt at self-destruction "
+      ]
+    },
+    {
+      "topic": 6,
+      "share": 0.0789,
+      "most_frequent": [
+        "close",
+        "city",
+        "give",
+        "night",
+        "woman",
+        "work",
+        "great",
+        "man"
+      ],
+      "most_distinctive": [
+        "close",
+        "woman",
+        "remarkable",
+        "heavy",
+        "rain",
+        "play",
+        "son",
+        "class"
+      ],
+      "examples": [
+        "WALLACK'S THEATRE.--To-night this popular establishment will be open for the regular Fall and Winter season, under the personal management of the dramatic veteran himself, with Mr. LESTER WALLACK as s",
+        "The old nursery story of \"Beauty and the Beast\" is known to everybody. The present sad condition of unfortunate Spain reminds us forcibly of this story. \" Beauty,\" the personification of the elevated "
+      ]
+    },
+    {
+      "topic": 7,
+      "share": 0.0771,
+      "most_frequent": [
+        "court",
+        "case",
+        "judge",
+        "states",
+        "united",
+        "charge",
+        "officer",
+        "arrest"
+      ],
+      "most_distinctive": [
+        "court",
+        "judge",
+        "case",
+        "united",
+        "states",
+        "charge",
+        "supreme",
+        "tile"
+      ],
+      "examples": [
+        "Mr. Thornton, now Minister at Buenos Ayres, is to be Minister at Rio Janeiro; Hon. Richard Edwards, now Charge d'Affaires and Consul-General at Caracas, is to be Minister at Buenos Ayres; Mr. Fagen, n",
+        "The case of Mrs. ELEANOR F. BISHOP vs. NATHANIEL C. BISHOP, which during the past three years, has successively occupied the attention of four Courts in this and another State, was again the subject o"
+      ]
+    },
+    {
+      "topic": 9,
+      "share": 0.0732,
+      "most_frequent": [
+        "new",
+        "york",
+        "steamship",
+        "arrive",
+        "mail",
+        "port",
+        "city",
+        "liverpool"
+      ],
+      "most_distinctive": [
+        "new",
+        "york",
+        "steamship",
+        "mail",
+        "arrive",
+        "port",
+        "liverpool",
+        "steamer"
+      ],
+      "examples": [
+        "The reported receipts of the principal kinds of Produce since our last, have been,NUM bbls. Ashes, NUM bbls. Flour, NUM bbls. Corn Meal, NUM bushels Wheat. NUM bushels Corn, NUM bushels Ryed, NUM bush",
+        "The reported receipts of the principal kinds of Produce, since our last, have been: NUM bbls. Ashes, NUM bbls. Flour,NUM bbls. and NUM bags Corn Meal, NUM bushels Wheat, NUM bushels Corn, NUM bushels "
+      ]
+    }
+  ],
+  "1870": [
+    {
+      "topic": 5,
+      "share": 0.1643,
+      "most_frequent": [
+        "street",
+        "evening",
+        "new",
+        "meeting",
+        "hold",
+        "city",
+        "hall",
+        "large"
+      ],
+      "most_distinctive": [
+        "street",
+        "evening",
+        "hall",
+        "avenue",
+        "church",
+        "work",
+        "meeting",
+        "park"
+      ],
+      "examples": [
+        "The usual monthly art reception at the Union League Club took place Thursday evening, and was well attended. Messrs. Avery Putnam had succeeded in getting together a larger number of pictures, busts, ",
+        "The parlors of the Young Men's Christian Association Building were crowded with a large assemblage of ladies and gentlemen last evening. the occasion being the reception of the New-York Academy of Sci"
+      ]
+    },
+    {
+      "topic": 7,
+      "share": 0.1472,
+      "most_frequent": [
+        "washington",
+        "committee",
+        "state",
+        "board",
+        "president",
+        "report",
+        "meet",
+        "democratic"
+      ],
+      "most_distinctive": [
+        "washington",
+        "committee",
+        "state",
+        "board",
+        "democratic",
+        "president",
+        "meet",
+        "convention"
+      ],
+      "examples": [
+        "The Board met in their Chamber, member fifteen city Hall, pursuant to call signed by a majority of members. Present--Thomas Coman, Esq., President, in the chair, and the following members: Aldermen Mo",
+        "The Board met in their Chamber, number fifteen City Hall, pursuant to a call signed by a majority of the members. Present--Thomas Coman, Esq., President, in the chair, and the following members: Alder"
+      ]
+    },
+    {
+      "topic": 0,
+      "share": 0.1438,
+      "most_frequent": [
+        "court",
+        "case",
+        "judge",
+        "trial",
+        "police",
+        "morning",
+        "county",
+        "john"
+      ],
+      "most_distinctive": [
+        "court",
+        "case",
+        "judge",
+        "trial",
+        "police",
+        "county",
+        "charge",
+        "supreme"
+      ],
+      "examples": [
+        "The MONTH term of the Circuit Court and Court of Oyer and Terminer for Westchester County opened at the Court-house, White Plains, yesterday morning, before Hon. J. F. BARNARD, Presiding Judge, Hon. R",
+        "The MONTH Term of the Circuit Court and Court of Oyer and Terminer, for Westchester County, commenced at the Court--house, W?? Plains, yesterday morning, before Hon. Justice TAPPEN, Hon. ROBERT COCHRA"
+      ]
+    },
+    {
+      "topic": 4,
+      "share": 0.1371,
+      "most_frequent": [
+        "city",
+        "ship",
+        "steam",
+        "morning",
+        "line",
+        "place",
+        "fire",
+        "capt"
+      ],
+      "most_distinctive": [
+        "city",
+        "ship",
+        "steam",
+        "line",
+        "capt",
+        "race",
+        "river",
+        "island"
+      ],
+      "examples": [
+        "We are enabled to give this morning additional particulars of the accident to the Erie mail-train, going west, on the Philadelphia and Erie Railroad, on Sunday morning, by a collision with the first s",
+        "The fourteenth annual regatta and games of the Hudson Boat Club took place yesterday afternoon, on the pretty stretch of water in front of the club-honse, at the foot of Washington-street, Jersey City"
+      ]
+    },
+    {
+      "topic": 3,
+      "share": 0.1157,
+      "most_frequent": [
+        "new",
+        "bill",
+        "house",
+        "york",
+        "session",
+        "great",
+        "large",
+        "committee"
+      ],
+      "most_distinctive": [
+        "bill",
+        "new",
+        "session",
+        "house",
+        "york",
+        "albany",
+        "pass",
+        "orleans"
+      ],
+      "examples": [
+        "SALT LAKE CITY, MONTH NUM. Startling facts have lately come to light tending to expose a system of wholesale cattle stealing at Corinne, Utah, extending over a period of about two years. Sixteen affid",
+        "TWEED'S bill to provide a further supply of water for the City of New-York, was up in Committee of the Whole in the Senate to-day, and occupied the larger part of the session. Several amendments were "
+      ]
+    },
+    {
+      "topic": 6,
+      "share": 0.1116,
+      "most_frequent": [
+        "company",
+        "railroad",
+        "business",
+        "interest",
+        "london",
+        "bank",
+        "take",
+        "report"
+      ],
+      "most_distinctive": [
+        "company",
+        "railroad",
+        "business",
+        "pacific",
+        "bank",
+        "iron",
+        "insurance",
+        "exchange"
+      ],
+      "examples": [
+        "The annual report of the Pennsylvania Railroad, read at the meeting of the stockholders, on the NUM of this month, shows a considerable increase within the past year in the business transacted and int",
+        "MADRID, MONTH NUM. The Carlist bands which were announced yesterday as having appeared in some of the provinces, and cut the telegraph wires, have not yet been suppressed. They are still active, and c"
+      ]
+    },
+    {
+      "topic": 2,
+      "share": 0.0931,
+      "most_frequent": [
+        "states",
+        "united",
+        "london",
+        "times",
+        "write",
+        "publish",
+        "receive",
+        "dispatch"
+      ],
+      "most_distinctive": [
+        "states",
+        "united",
+        "london",
+        "write",
+        "publish",
+        "times",
+        "dispatch",
+        "news"
+      ],
+      "examples": [
+        "A correspodent of the Pall Mall Gazette, writing from Vienna under date of MONTH NUM, supplies the following sketch of the place in which the wines of Prince Esterhazy are sold to the million: \"In the",
+        "Our special correspondent at the German head-quarters before Paris telegraphs, on the authority of the official orders of the King, that the bombardment of the French capital will begin between the NU"
+      ]
+    },
+    {
+      "topic": 1,
+      "share": 0.0872,
+      "most_frequent": [
+        "city",
+        "hold",
+        "public",
+        "meeting",
+        "country",
+        "action",
+        "war",
+        "hear"
+      ],
+      "most_distinctive": [
+        "columbus",
+        "declare",
+        "idea",
+        "cincinnati",
+        "executive",
+        "settle",
+        "trustees",
+        "campaign"
+      ],
+      "examples": [
+        "A large and enthusiastic meeting of the Democratic Reformers was held at Germania Hall, in the Twentieth Ward, last evening. HENRY L. CLINTON addressed the meeting. After speaking of the enormous expe",
+        "LONG BRANCH, N.J., MONTH NUM.--President GRANT and family will remain here at his cottage the remainder of the season, and will, on leaving here, proceed to Washington. The President has abandoned his"
+      ]
+    }
+  ],
+  "1880": [
+    {
+      "topic": 1,
+      "share": 0.1287,
+      "most_frequent": [
+        "court",
+        "case",
+        "judge",
+        "street",
+        "man",
+        "john",
+        "police",
+        "james"
+      ],
+      "most_distinctive": [
+        "court",
+        "judge",
+        "case",
+        "trial",
+        "police",
+        "arrest",
+        "james",
+        "murder"
+      ],
+      "examples": [
+        "Michael McAdams, the fellow who shot Thomas F. McConnell, Detective McConnell's son, on Sunday night, was arraigned at the Jefferson Market Police Court yesterday, and on a certificate from the surgeo",
+        "Miss Catharine Doyle, a young woman employed at Stern's, in West Twenty-third-street, and living at No. NUM Perry-street, appeared in the Jefferson Market Police Court yesterday, in response to a summ"
+      ]
+    },
+    {
+      "topic": 0,
+      "share": 0.1205,
+      "most_frequent": [
+        "washington",
+        "states",
+        "united",
+        "report",
+        "company",
+        "receive",
+        "president",
+        "state"
+      ],
+      "most_distinctive": [
+        "states",
+        "united",
+        "washington",
+        "report",
+        "receive",
+        "company",
+        "secretary",
+        "letter"
+      ],
+      "examples": [
+        "At a meeting of the Executive Committee of the Western Union Telegraph Company yesterday a letter was read from President King, of the Union Trust Company, the transfer agent of Western Union, calling",
+        "WASHINGTON, MONTH NUM.--As a result of the recent discovery that a clerk in Third Assistant Postmaster-General Hazen's office had been stealing postage Stamps for several months, Postmaster-General Gr"
+      ]
+    },
+    {
+      "topic": 6,
+      "share": 0.1175,
+      "most_frequent": [
+        "new",
+        "railroad",
+        "company",
+        "york",
+        "church",
+        "city",
+        "chicago",
+        "road"
+      ],
+      "most_distinctive": [
+        "railroad",
+        "new",
+        "company",
+        "church",
+        "road",
+        "york",
+        "park",
+        "line"
+      ],
+      "examples": [
+        "IOWA CITY, Iowa, MONTH NUM.--A wild freight train, laden with coal, on the Iowa City Branch of the Burlington, Cedar Rapids and Northern Railway, struck a cow just on the edge of the first section of ",
+        "Visitors to the City assembled on the Polo Grounds in large numbers yesterday, afternoon to witness the game of base-ball played there between the Athletics, of Philadelphia, and the Metropolitan Club"
+      ]
+    },
+    {
+      "topic": 7,
+      "share": 0.1157,
+      "most_frequent": [
+        "fire",
+        "night",
+        "city",
+        "morning",
+        "street",
+        "find",
+        "man",
+        "body"
+      ],
+      "most_distinctive": [
+        "fire",
+        "find",
+        "night",
+        "body",
+        "steamer",
+        "morning",
+        "capt",
+        "city"
+      ],
+      "examples": [
+        "Robert Barlow, a molder, employed in the Grant Locomotive Works, at Paterson, went to work yesterday morning, but feeling sick, he left and started for home. He had to cross the Passaio Falls grounds ",
+        "Owing to the high wind yesterday afternoon NUM engines and the fire-boat Havemeyer were required to put out a fire in C.W. Alcott Co.'s kindling-wood yard and their three-story manufactory on the nort"
+      ]
+    },
+    {
+      "topic": 3,
+      "share": 0.1039,
+      "most_frequent": [
+        "new",
+        "great",
+        "city",
+        "theatre",
+        "stock",
+        "death",
+        "night",
+        "give"
+      ],
+      "most_distinctive": [
+        "theatre",
+        "stock",
+        "regiment",
+        "market",
+        "death",
+        "great",
+        "hartford",
+        "past"
+      ],
+      "examples": [
+        "The last performance of \"Our English Friend\" will be given this afternoon at Daly's Theatre, and, by way of strong contrast, that amusing farce will be succeeded to-night by the revival of a comic wor",
+        "--After the battle of Orthez, and a force having been sent under very peculiar circumstances toward Bordeaux, the Duke having written his dispatches for England, with an account of the battle, and als"
+      ]
+    },
+    {
+      "topic": 4,
+      "share": 0.0926,
+      "most_frequent": [
+        "house",
+        "club",
+        "bill",
+        "morning",
+        "evening",
+        "washington",
+        "yacht",
+        "hotel"
+      ],
+      "most_distinctive": [
+        "club",
+        "yacht",
+        "bill",
+        "house",
+        "government",
+        "rest",
+        "hotel",
+        "crowd"
+      ],
+      "examples": [
+        "WASHINGTON, MONTH NUM.--The majority and minority reports of the Ways and Means Committee on the Morrison Tariff bill were submitted to the House to-day. The division in committee was upon strict part",
+        "The accommodations of the war-ship Trenton have proved insufficient for the French guests who have accepted the Government's invitation to assist at the Yorktown centenary, and additional transportati"
+      ]
+    },
+    {
+      "topic": 9,
+      "share": 0.0908,
+      "most_frequent": [
+        "committee",
+        "state",
+        "convention",
+        "district",
+        "republican",
+        "hold",
+        "party",
+        "meeting"
+      ],
+      "most_distinctive": [
+        "convention",
+        "district",
+        "republican",
+        "committee",
+        "state",
+        "democratic",
+        "party",
+        "election"
+      ],
+      "examples": [
+        "BUFFALO, MONTH NUM.--The ward caucuses to elect delegates to the Congressional District Convention, and to the three Assembly District Conventions of Buffalo, were held in this city to-day. There was ",
+        "HAVANA, MONTH NUM.--At the Schuyler County Republican Convention held here today a vote for Presidential preferences was taken, which resulted in NUM votes for Blaine and NUM scattering votes. The del"
+      ]
+    },
+    {
+      "topic": 8,
+      "share": 0.0873,
+      "most_frequent": [
+        "city",
+        "board",
+        "hold",
+        "meeting",
+        "mayor",
+        "state",
+        "new",
+        "president"
+      ],
+      "most_distinctive": [
+        "board",
+        "mayor",
+        "hold",
+        "meeting",
+        "city",
+        "common",
+        "commissioners",
+        "coal"
+      ],
+      "examples": [
+        "Matters of interest were discussed at the meeting of the Trustees of the New-York and Brooklyn Bridge yesterday afternoon. Fifteen members of the board were present. They were: President H.C. Murphy, ",
+        "SARATOGA, MONTH NUM.--The American Papermakers' Association began its third annual session at the Grand Union Hotel at NUM o'clock this morning. About NUM members were present. The President, William "
+      ]
+    },
+    {
+      "topic": 5,
+      "share": 0.0872,
+      "most_frequent": [
+        "new",
+        "street",
+        "evening",
+        "york",
+        "club",
+        "brooklyn",
+        "young",
+        "avenue"
+      ],
+      "most_distinctive": [
+        "new",
+        "street",
+        "evening",
+        "club",
+        "york",
+        "brooklyn",
+        "athletic",
+        "society"
+      ],
+      "examples": [
+        "The seventh annual race meet of the Kings County wheelmen took place yesterday afternoon on the Brooklyn Athletic Association's grounds. There were many spectators, the majority being ladies. The meet",
+        "In observance of the week of prayer for young men, recognized in all Christian countries, a series of addresses to young men only will be given at the Twenty-third-street branch of the Young Men's Chr"
+      ]
+    },
+    {
+      "topic": 2,
+      "share": 0.0558,
+      "most_frequent": [
+        "cent",
+        "london",
+        "rate",
+        "good",
+        "army",
+        "order",
+        "fund",
+        "grand"
+      ],
+      "most_distinctive": [
+        "cent",
+        "sugar",
+        "rate",
+        "coast",
+        "league",
+        "army",
+        "enjoy",
+        "fund"
+      ],
+      "examples": [
+        "Eggs are in abundant supply and prices are low. Small Southern eggs are retailing at the rate of NUM to NUM for a quarter, and good large ones from near points and the West at the rate of NUM to",
+        "The Summer encampment of the NewYork division of the Grand Army of the Republic was transferred, yesterday, from Brooklyn to the emerald shores of Starin's Glen Island, where upward of NUM comrades, w"
+      ]
+    }
+  ],
+  "1890": [
+    {
+      "topic": 6,
+      "share": 0.1245,
+      "most_frequent": [
+        "new",
+        "york",
+        "committee",
+        "company",
+        "railroad",
+        "city",
+        "report",
+        "state"
+      ],
+      "most_distinctive": [
+        "committee",
+        "new",
+        "company",
+        "york",
+        "railroad",
+        "report",
+        "appoint",
+        "railway"
+      ],
+      "examples": [
+        "BOSTON, MONTH NUM. -- At the annual meeting of the West End Street Railway Company to-day the old Board of Directors was re-elected, and the stockholders also approved plans for an elevated road. New ",
+        "The Republican State Committee will meet at the Fifth Avenue Hotel, Broadway and Twenty-third Street, at noon to-day, to elect officers and a campaign committee, and to make general arrangements for t"
+      ]
+    },
+    {
+      "topic": 2,
+      "share": 0.1185,
+      "most_frequent": [
+        "city",
+        "county",
+        "state",
+        "night",
+        "man",
+        "democratic",
+        "old",
+        "republican"
+      ],
+      "most_distinctive": [
+        "democratic",
+        "county",
+        "city",
+        "convention",
+        "candidate",
+        "republican",
+        "party",
+        "rico"
+      ],
+      "examples": [
+        "The Republican Party, through its State Committee, will meet at the Fifth Avenue Hotel at noon to-day to choose time and place in which to hold the convention which will nominate candidates for State ",
+        "Detective Sergeants Heard and Price of Inspector McLaughlin's force made an important capture yesterday morning in the person of Frank Davis, otherwise known as Sinclair, a Chicago burglar who is resp"
+      ]
+    },
+    {
+      "topic": 8,
+      "share": 0.1128,
+      "most_frequent": [
+        "court",
+        "police",
+        "board",
+        "case",
+        "justice",
+        "state",
+        "supreme",
+        "general"
+      ],
+      "most_distinctive": [
+        "court",
+        "supreme",
+        "justice",
+        "police",
+        "case",
+        "attorney",
+        "board",
+        "charge"
+      ],
+      "examples": [
+        "The case brought before the Supreme Court of the United States on appeal from the final decision, of the Supreme Court of the State of Michigan, to test the constitutionality of the law of that State ",
+        "WASHINGTON, MONTH NUM. -- The spectacle of the Attorney General of the United States appearing as a private attorney, so called, before the United States Supreme Court to argue against the constitutio"
+      ]
+    },
+    {
+      "topic": 9,
+      "share": 0.1116,
+      "most_frequent": [
+        "new",
+        "meeting",
+        "association",
+        "season",
+        "club",
+        "hold",
+        "night",
+        "york"
+      ],
+      "most_distinctive": [
+        "season",
+        "association",
+        "meeting",
+        "club",
+        "volunteer",
+        "hold",
+        "new",
+        "night"
+      ],
+      "examples": [
+        "The members of Good Government Club C will hold their next monthly dinner next Saturday evening, at the City Club, when the subject of \"The Municipal Campaign of NUM\" will be taken up. Members of Good",
+        "CHICAGO, MONTH NUM. -- Business at the theatres continues to be good, although the end of the regular season is at hand. The presence in the city of first-class attractions at-nearly all the theatres "
+      ]
+    },
+    {
+      "topic": 3,
+      "share": 0.1115,
+      "most_frequent": [
+        "states",
+        "united",
+        "street",
+        "church",
+        "washington",
+        "avenue",
+        "morning",
+        "london"
+      ],
+      "most_distinctive": [
+        "states",
+        "united",
+        "church",
+        "street",
+        "avenue",
+        "fourth",
+        "fifth",
+        "washington"
+      ],
+      "examples": [
+        "OTTAWA, Ontario, MONTH NUM. -- The recent census of the Dominion, showing the extreme smallness of the apparent increase in population during the past ten years, formed the subject of a motion of want",
+        "PHILADELPHIA, MONTH NUM. -- The market opened rather weak, and lacked strength almost through the entire day, rallying a little before the close. Reading was hammered by the traders on the rumor that "
+      ]
+    },
+    {
+      "topic": 5,
+      "share": 0.0959,
+      "most_frequent": [
+        "race",
+        "london",
+        "great",
+        "large",
+        "afternoon",
+        "park",
+        "people",
+        "morning"
+      ],
+      "most_distinctive": [
+        "race",
+        "london",
+        "cuba",
+        "mile",
+        "park",
+        "tampa",
+        "win",
+        "track"
+      ],
+      "examples": [
+        "At last the Coney Island Jockey Club have made public the entries to the Suburban Handicap, the great mile-and-a-quarter race which always attracts such great crowds to the beautiful Sheepshead Bay tr",
+        "FLUSHING, L.I., MONTH NUM. -- About NUM spectators witnessed the races at the tournament of the Mercury Wheel Club on the half-mile track of the Flushing Driving Club this afternoon. The principal rac"
+      ]
+    },
+    {
+      "topic": 7,
+      "share": 0.0924,
+      "most_frequent": [
+        "new",
+        "york",
+        "club",
+        "company",
+        "city",
+        "game",
+        "navy",
+        "play"
+      ],
+      "most_distinctive": [
+        "new",
+        "yard",
+        "navy",
+        "newport",
+        "play",
+        "cabinet",
+        "game",
+        "orange"
+      ],
+      "examples": [
+        "The Manhattan Bicycle Club and the Bushwick Wheelmen rolled two games last night in the wheelmen's bowling tournament series, on Gaetzner's alleys, Hamburg and Greene Avenues, Brooklyn. The Bushwicks ",
+        "CLEVELAND, Ohio, MONTH NUM. -- A rear-end collision occurred between two sections of a Grand Army of the Republic excursion train on the Baltimore and Ohio Road at Kent, Ohio, this morning. Two sleepi"
+      ]
+    },
+    {
+      "topic": 4,
+      "share": 0.0814,
+      "most_frequent": [
+        "times",
+        "review",
+        "read",
+        "give",
+        "saturday",
+        "article",
+        "issue",
+        "paper"
+      ],
+      "most_distinctive": [
+        "times",
+        "review",
+        "read",
+        "article",
+        "reader",
+        "publish",
+        "saturday",
+        "paper"
+      ],
+      "examples": [
+        "The second week of Souza's great musical festival at Manhattan Beach concludes Sunday night. There are complete changes of programme twice daily. In point of popular interest the present festival surp",
+        "The speech of the Secretary of the Treasury last evening at the banquet of the Chamber of Commerce was worthy of the high place he holds in the National Government. In simple and clear language, and w"
+      ]
+    },
+    {
+      "topic": 0,
+      "share": 0.0812,
+      "most_frequent": [
+        "washington",
+        "war",
+        "department",
+        "man",
+        "san",
+        "newspaper",
+        "london",
+        "spanish"
+      ],
+      "most_distinctive": [
+        "washington",
+        "san",
+        "newspaper",
+        "spanish",
+        "war",
+        "spain",
+        "correspondent",
+        "department"
+      ],
+      "examples": [
+        "TERRE HAUTE, Ind. MONTH NUM. -- Col. Elliott F. Shepard's death had an exact counterpart here to-day. Max Ehrman, aged NUM years, a wealthy German determined, although otherwise in good health, to hav",
+        "NEW-YORK. The British steamship Grenville, which sailed from Philadelphia for Stettin MONTH NUM, has lost her propeller, and is making her way to this port under sail. News of her mishap was brought y"
+      ]
+    },
+    {
+      "topic": 1,
+      "share": 0.0701,
+      "most_frequent": [
+        "bill",
+        "report",
+        "state",
+        "washington",
+        "house",
+        "senate",
+        "new",
+        "havana"
+      ],
+      "most_distinctive": [
+        "bill",
+        "havana",
+        "report",
+        "vote",
+        "senate",
+        "permit",
+        "victory",
+        "tariff"
+      ],
+      "examples": [
+        "Now that any action by the House of Representatives on the Free-Coinage bill is likely to be postponed for some weeks, until the pressing appropriation bills and possibly the tariff bills of the Ways ",
+        "Tariff reform can wait. The new currency system, whatever it is to be, can wait. The naked repeal of the silver-purchase provisions of the Sherman act without complications or the discussion of substi"
+      ]
+    }
+  ],
+  "1930": [
+    {
+      "topic": 1,
+      "share": 0.1919,
+      "most_frequent": [
+        "new",
+        "cent",
+        "report",
+        "price",
+        "stock",
+        "market",
+        "government",
+        "exchange"
+      ],
+      "most_distinctive": [
+        "cent",
+        "price",
+        "stock",
+        "market",
+        "report",
+        "exchange",
+        "government",
+        "new"
+      ],
+      "examples": [
+        "Stocks led a general rise in the financial markets yesterday. Wheat gained NUM to NUM cent a bushel; cotton rose NUM to NUM cents a bale; bonds were generally higher, and stocks advanced on active tra",
+        "A further rally in United States Government securities and irregularly lower prices on domestic corporation issues and foreign loans characterized dealing's in bonds on the Stock Exchange yesterday. A"
+      ]
+    },
+    {
+      "topic": 3,
+      "share": 0.1683,
+      "most_frequent": [
+        "president",
+        "committee",
+        "washington",
+        "court",
+        "state",
+        "new",
+        "united",
+        "labor"
+      ],
+      "most_distinctive": [
+        "president",
+        "committee",
+        "court",
+        "labor",
+        "chairman",
+        "roosevelt",
+        "washington",
+        "governor"
+      ],
+      "examples": [
+        "WASHINGTON, MONTH NUM. -- William J. Donovan, Assistant Attorney General in the Hoover administration, will file suit tomorrow in the District of Columbia Supreme Court to enjoin Postmaster General Fa",
+        "Conforming to its policy of attacking racketeering in trade unions, as outlined at its recent Cincinnati convention the American Federation of Labor, through William Green, its president, has requeste"
+      ]
+    },
+    {
+      "topic": 2,
+      "share": 0.1287,
+      "most_frequent": [
+        "new",
+        "york",
+        "hold",
+        "club",
+        "annual",
+        "night",
+        "tonight",
+        "national"
+      ],
+      "most_distinctive": [
+        "new",
+        "york",
+        "club",
+        "hotel",
+        "hold",
+        "annual",
+        "dinner",
+        "tonight"
+      ],
+      "examples": [
+        "MONTREAL, MONTH NUM (Canadian Press). -- The battle for first place in scoring in the National Hockey League continues to be a friendly duel between Harvey Jackson and Charlie Conacher, Toronto Maple ",
+        "The return of Ed (Strangler) Lewis to prominence was the outstanding feature of professional wrestling during the past year. Lewis, through victories over Richard Shikat, Jack Sherry and Ray Steele, g"
+      ]
+    },
+    {
+      "topic": 7,
+      "share": 0.1245,
+      "most_frequent": [
+        "street",
+        "home",
+        "die",
+        "old",
+        "west",
+        "avenue",
+        "new",
+        "night"
+      ],
+      "most_distinctive": [
+        "die",
+        "home",
+        "street",
+        "old",
+        "avenue",
+        "west",
+        "hospital",
+        "building"
+      ],
+      "examples": [
+        "Sir Thomas Beecham concluded his three weeks' visit as guest conductor of the Philharmonic-Symphony Orchestra at Carnegie Hall yesterday afternoon. The musicians stood as Sir Thomas walked to the podi",
+        "Joseph T. Fosse, NUM years old, of NUM West Sixty-first Street, a first grade fireman attached to Engine Company NUM, NUM West Sixty-third Street, died last night at the fire house after returning fro"
+      ]
+    },
+    {
+      "topic": 4,
+      "share": 0.1189,
+      "most_frequent": [
+        "new",
+        "university",
+        "college",
+        "york",
+        "school",
+        "work",
+        "man",
+        "city"
+      ],
+      "most_distinctive": [
+        "university",
+        "college",
+        "new",
+        "school",
+        "student",
+        "work",
+        "art",
+        "book"
+      ],
+      "examples": [
+        "Prize awards in the third annual student competition conducted by the College Art Association were announced yesterday. The prize for oil painting was awarded to Rudolf Myers of Indiana University; fo",
+        "A lively interest in the children's museum idea as evidenced by progress in plans for two new centers in the metropolitan area is reported by Mrs. Dean C. Osborne, chairman of the children's museum se"
+      ]
+    },
+    {
+      "topic": 0,
+      "share": 0.1178,
+      "most_frequent": [
+        "game",
+        "club",
+        "team",
+        "high",
+        "defeat",
+        "second",
+        "win",
+        "championship"
+      ],
+      "most_distinctive": [
+        "team",
+        "defeat",
+        "game",
+        "round",
+        "championship",
+        "win",
+        "high",
+        "score"
+      ],
+      "examples": [
+        "Swimmers of Textile High yesterday sprang a surprise by defeating the Evander Childs team, joint holder with De Witt Clinton of the Manhattan-Bronx-Richmond senior high school championship of the P.S.",
+        "Scoring all its points in three of the twelve events contested, De Witt Clinton High School won the team honors in the annual city P.S.A.L. senior high schools novice track and field meet yesterday at"
+      ]
+    },
+    {
+      "topic": 5,
+      "share": 0.0903,
+      "most_frequent": [
+        "company",
+        "president",
+        "american",
+        "state",
+        "railroad",
+        "corporation",
+        "car",
+        "great"
+      ],
+      "most_distinctive": [
+        "company",
+        "railroad",
+        "car",
+        "ave",
+        "purchase",
+        "electric",
+        "kill",
+        "numxnum"
+      ],
+      "examples": [
+        "DETROIT, MONTH NUM -- Early resumptiom of production by the Ford Motor Company and consequent rehiring of NUM Ford workmen here and in other cities are forecast tonight when the Briggs Manufacturing C",
+        "H. Hobart Porter, who for twentyfive years has served successively as president and chairman of the board of the American Water Works and Electric Company, told shareholders of the company at their an"
+      ]
+    },
+    {
+      "topic": 6,
+      "share": 0.0597,
+      "most_frequent": [
+        "daughter",
+        "son",
+        "afternoon",
+        "church",
+        "robert",
+        "john",
+        "city",
+        "boston"
+      ],
+      "most_distinctive": [
+        "daughter",
+        "son",
+        "engagement",
+        "marry",
+        "robert",
+        "marriage",
+        "boston",
+        "securities"
+      ],
+      "examples": [
+        "Miss Alison Hardy, daughter of Mrs. Charles Ashley Hardy of NUM East Seventy-fifth Street, formerly of Boston, Mass., will be married to Robert Bruce Harkness Jr., son of Dr. and Mrs. Robert Bruce Har",
+        "MARKGROENINGEN, Germany, MONTH NUM. -- An aged and deaf saddle-maker and his invalid wife were desolate today over the news from America that their daughter Anna, through being the wife of Bruno Richa"
+      ]
+    }
+  ],
+  "1940": [
+    {
+      "topic": 0,
+      "share": 0.1754,
+      "most_frequent": [
+        "united",
+        "states",
+        "washington",
+        "government",
+        "war",
+        "general",
+        "state",
+        "london"
+      ],
+      "most_distinctive": [
+        "united",
+        "states",
+        "government",
+        "foreign",
+        "paris",
+        "general",
+        "washington",
+        "communist"
+      ],
+      "examples": [
+        "WASHINGTON, MONTH NUM -- The United States and Great Britain will begin discussing post-war economic reconstruction problems tomorrow when Sir Frederick LeithRoss, chief economic adviser to the Britis",
+        "An appeal to the nations of the Western Hemisphere to open their doors to about NUM anti-fascist refugees in France will be laid hefor the Inter-American Conference of Foreign Ministers in Havana, acc"
+      ]
+    },
+    {
+      "topic": 4,
+      "share": 0.1553,
+      "most_frequent": [
+        "new",
+        "york",
+        "american",
+        "times",
+        "city",
+        "game",
+        "boston",
+        "tonight"
+      ],
+      "most_distinctive": [
+        "new",
+        "york",
+        "times",
+        "game",
+        "boston",
+        "team",
+        "championship",
+        "play"
+      ],
+      "examples": [
+        "ENDICOTT, N. Y., MONTH NUM -- Final matches in the annual championship tournament sponsored by the New York State Chess Association were contested today at En-Joie Park. Larry Evans, the NUM-year-old ",
+        "The champion team of the Manhattan Chess Club, although in a triple tie with City College and the Steinitz Chess Club in the match record, leads by half a point in the game score as a result of its vi"
+      ]
+    },
+    {
+      "topic": 5,
+      "share": 0.1509,
+      "most_frequent": [
+        "washington",
+        "labor",
+        "war",
+        "city",
+        "national",
+        "service",
+        "federal",
+        "committee"
+      ],
+      "most_distinctive": [
+        "washington",
+        "labor",
+        "federal",
+        "service",
+        "union",
+        "bank",
+        "committee",
+        "national"
+      ],
+      "examples": [
+        "WASHINGTON, MONTH NUM--Increases in loans, discounts, total deposits, assets and holdings of government obligations of various kinds and a decrease in holdings of other securities at a reported for NU",
+        "Commercial, industrial and agricultural loans of the reporting New York City member banks of the Federal Reserve System declined sharply last week, falling $NUM to $NUM, it was disclosed yesterday. Ac"
+      ]
+    },
+    {
+      "topic": 1,
+      "share": 0.141,
+      "most_frequent": [
+        "new",
+        "street",
+        "city",
+        "old",
+        "court",
+        "president",
+        "school",
+        "building"
+      ],
+      "most_distinctive": [
+        "street",
+        "building",
+        "court",
+        "school",
+        "story",
+        "old",
+        "book",
+        "health"
+      ],
+      "examples": [
+        "The New York Life Insurance Company has sold the twelve-story and penthouse apartment building at NUM West End Avenue, southeast corner of Seventy-eighth Street, to the NUM West End Avenue Realty Corp",
+        "The twelve-story and penthouse apartment building at the northeast corner of Fifth Avenue and Eighty-eighth Street, known as NUM Fifth Avenue and NUM East Eighty-eighth Street, has been sold by the Ba"
+      ]
+    },
+    {
+      "topic": 7,
+      "share": 0.1127,
+      "most_frequent": [
+        "cent",
+        "price",
+        "report",
+        "market",
+        "trade",
+        "company",
+        "chicago",
+        "high"
+      ],
+      "most_distinctive": [
+        "cent",
+        "price",
+        "market",
+        "trade",
+        "chicago",
+        "sale",
+        "high",
+        "report"
+      ],
+      "examples": [
+        "Last week the Irving Fisher index of wholesale commodity prices remained at the previous week's level of NUM. The raw materials index declined NUM per cent as decreases in the prices of potatoes, lamb",
+        "Despite higher taxes and operating costs, E.H. Little, president of the Colgate-Palmolive-Peet Company announced a substantial gain in earnings in the semi-annual report mailed to stockholders today. "
+      ]
+    },
+    {
+      "topic": 2,
+      "share": 0.0979,
+      "most_frequent": [
+        "night",
+        "new",
+        "hall",
+        "york",
+        "nations",
+        "annual",
+        "program",
+        "lake"
+      ],
+      "most_distinctive": [
+        "night",
+        "hall",
+        "lake",
+        "nations",
+        "church",
+        "metropolitan",
+        "madison",
+        "success"
+      ],
+      "examples": [
+        "In celebration of having aided the NUM boy in its thirty-six years of service, the Big Brother Movement, Inc., held a dinner last night in the Hotel Commodore. Mrs. Wilton Merle-Smith, wife of the lat",
+        "One of the outstanding events of the early season will take place Wednesday night when a gala anniversary ball will be given in the grand ballroom of the Waldorf-Astoria. A two-fold purpose envelops p"
+      ]
+    },
+    {
+      "topic": 6,
+      "share": 0.0892,
+      "most_frequent": [
+        "force",
+        "air",
+        "army",
+        "london",
+        "british",
+        "japanese",
+        "german",
+        "war"
+      ],
+      "most_distinctive": [
+        "air",
+        "force",
+        "army",
+        "japanese",
+        "london",
+        "british",
+        "mile",
+        "german"
+      ],
+      "examples": [
+        "BERLIN, MONTH NUM (From German broadcasts recorded by The Associated Press) -- British resistance in North Africa \"has stiffened to a certain extent,\" Dienst aus Deutschland acknowledged tonight, quot",
+        "CHUNGKING, China, MONTH NUM (U.P) -- Six months ago Brig. Gen. Claire L. Chennault, now commander of United States Army Air Forces in China, stood on a Northern Burma air base with a cluster of Americ"
+      ]
+    },
+    {
+      "topic": 3,
+      "share": 0.0775,
+      "most_frequent": [
+        "white",
+        "house",
+        "president",
+        "club",
+        "san",
+        "king",
+        "morning",
+        "election"
+      ],
+      "most_distinctive": [
+        "king",
+        "white",
+        "corn",
+        "san",
+        "buenos",
+        "aires",
+        "yonkers",
+        "francisco"
+      ],
+      "examples": [
+        "A race committee chairman could get up a pretty fair regatta out of the small sailing craft on display in Grand Central Palace. As a matter of fact, some of the boats probably will be drifting around ",
+        "Beaten favorite in both the Kentucky Derby and Weakness, the C. V. Whitney-Abram S. Hewitt colt, Phalanx, will attempt to regain some measure of lost prestige today in the eighth running of the $NUM a"
+      ]
+    }
+  ],
+  "1950": [
+    {
+      "topic": 0,
+      "share": 0.2254,
+      "most_frequent": [
+        "new",
+        "york",
+        "cent",
+        "report",
+        "city",
+        "company",
+        "end",
+        "stock"
+      ],
+      "most_distinctive": [
+        "cent",
+        "new",
+        "report",
+        "york",
+        "company",
+        "stock",
+        "share",
+        "price"
+      ],
+      "examples": [
+        "A moderately rising level of oil imports would benefit the American consumer, according to a report published today by the Petroleum Industry Research Foundation, Inc. The report said \"domestic prices",
+        "The near-by MONTH coffee position soared the NUM-cents-a-pound dally limit yesterday on the New York Coffee and Sugar Exchange. The rise was influenced by reports that the expected revision in Brazil'"
+      ]
+    },
+    {
+      "topic": 5,
+      "share": 0.1963,
+      "most_frequent": [
+        "president",
+        "new",
+        "washington",
+        "state",
+        "york",
+        "eisenhower",
+        "committee",
+        "general"
+      ],
+      "most_distinctive": [
+        "president",
+        "washington",
+        "state",
+        "eisenhower",
+        "congress",
+        "senate",
+        "committee",
+        "election"
+      ],
+      "examples": [
+        "Prime Minister David Ben-Gurion of Israel asserted last night that the State of Israel was established to preserve human dignity and freedom and to safeguard the concept of democratic ideals and princ",
+        "WASHINGTON, MONTH NUM -- Gordon Dean, former chairman of the Atomic Energy Commission, tonight hailed President Eisenhower's proposal for an atomic energy pool for peaceful purposes as \"thoroughly wor"
+      ]
+    },
+    {
+      "topic": 3,
+      "share": 0.1738,
+      "most_frequent": [
+        "new",
+        "old",
+        "night",
+        "season",
+        "york",
+        "national",
+        "second",
+        "win"
+      ],
+      "most_distinctive": [
+        "season",
+        "old",
+        "victory",
+        "play",
+        "game",
+        "club",
+        "win",
+        "night"
+      ],
+      "examples": [
+        "Clint Hartung's two-run pinch homer in the eighth inning and Sal Maglie's two-strikeout relief pitching in the ninth fanned the National League pennant race into new flame yesterday. These and Other h",
+        "Columbia is favored over a Cornell team that has yet to win a game. Nevertheless Lou Little views tomorrow's contest at Baker Field with considerable trepidation, in light of the fact that Bill Whelan"
+      ]
+    },
+    {
+      "topic": 2,
+      "share": 0.1398,
+      "most_frequent": [
+        "street",
+        "new",
+        "story",
+        "company",
+        "building",
+        "life",
+        "avenue",
+        "president"
+      ],
+      "most_distinctive": [
+        "street",
+        "story",
+        "building",
+        "life",
+        "sell",
+        "avenue",
+        "company",
+        "apartment"
+      ],
+      "examples": [
+        "William Hong bought for investment from NUM Chrystie Street, Inc., the six-story apartment house on plot NUM by NUM feet at NUM-NUM Chrystie Street in a deal negotiated by Henry A. Strauss, broker. Ti",
+        "The three-story store and apartment building at NUM Eighteenth Avenue in Brooklyn has been sold by Elizabeth Stablein and Cornelia Young to the Ebinger Realty Company. Title was insured by the City Ti"
+      ]
+    },
+    {
+      "topic": 1,
+      "share": 0.1346,
+      "most_frequent": [
+        "united",
+        "states",
+        "soviet",
+        "nations",
+        "union",
+        "war",
+        "world",
+        "paris"
+      ],
+      "most_distinctive": [
+        "united",
+        "states",
+        "soviet",
+        "nations",
+        "premier",
+        "moscow",
+        "germany",
+        "paris"
+      ],
+      "examples": [
+        "BONN, Germany, MONTH NUM -- The Western powers and West Germany have offered the Soviet Union a chance to cooperate in reuniting Germany and the West has not abandoned hope that Moscow will grasp this",
+        "TOKYO, Monday, MONTH NUM--In a statement made today, the first anniversary of the Korean war, Gen. Matthew B. Ridgway, Supreme Commander of Allied Forces in the Pacific, warned the Chinese people that"
+      ]
+    },
+    {
+      "topic": 4,
+      "share": 0.1302,
+      "most_frequent": [
+        "new",
+        "city",
+        "american",
+        "state",
+        "film",
+        "school",
+        "hollywood",
+        "boy"
+      ],
+      "most_distinctive": [
+        "film",
+        "hollywood",
+        "boy",
+        "poet",
+        "artist",
+        "school",
+        "girl",
+        "art"
+      ],
+      "examples": [
+        "WASHINGTON, MONTH NUM -- Queen Juliana of the Netherlands and her husband, Prince Bernard, landed today from a sunny spring sky in a Royal Dutch Airlines DC-NUM, \"The Flying Dutchman,\" and opened a ne",
+        "Today's new film is \"Smoke Jumpers,\" a Twentieth Century-Fox melodrama in Technicolor, formerly titled \"Red Skies of Montana,\" featuring Richard Widmark, Constance Smith and Jeffrey Hunter, at the Glo"
+      ]
+    }
+  ],
+  "1960": [
+    {
+      "topic": 3,
+      "share": 0.1995,
+      "most_frequent": [
+        "united",
+        "states",
+        "win",
+        "tonight",
+        "game",
+        "national",
+        "soviet",
+        "team"
+      ],
+      "most_distinctive": [
+        "united",
+        "states",
+        "win",
+        "tonight",
+        "game",
+        "team",
+        "soviet",
+        "victory"
+      ],
+      "examples": [
+        "MONTREAL, MONTH NUM (UPI) -- The Montreal Canadiens scored four third-period goals to break up a tense struggle and rout the Chicago Black Hawks, NUM -- NUM, tonight in the opening game of the best-of",
+        "NEW HAVEN, MONTH NUM--John Pont, Yale's new head football coach, was carried off the field in triumph today after Yale had won a fiercely fought game with Dartmouth, NUM--NUM. Dartmouth's defeat was t"
+      ]
+    },
+    {
+      "topic": 0,
+      "share": 0.1803,
+      "most_frequent": [
+        "president",
+        "new",
+        "washington",
+        "york",
+        "united",
+        "announce",
+        "state",
+        "american"
+      ],
+      "most_distinctive": [
+        "president",
+        "washington",
+        "new",
+        "nixon",
+        "administration",
+        "committee",
+        "senator",
+        "johnson"
+      ],
+      "examples": [
+        "WASHINGTON, MONTH NUM (AP) The Interstate Commerce Commission and the Justice Department asked a three-judge federal court in New York today to forbid opponents of the merger of the Pennsylvania and N",
+        "Mayor Lindsay, vice chairman of the National Advisory Commission on Civil Disorders, announced yesterday that the commission would hold an emergency meeting to decide how President Johnson and Congres"
+      ]
+    },
+    {
+      "topic": 5,
+      "share": 0.1787,
+      "most_frequent": [
+        "company",
+        "south",
+        "new",
+        "cent",
+        "report",
+        "vietnam",
+        "price",
+        "end"
+      ],
+      "most_distinctive": [
+        "south",
+        "company",
+        "cent",
+        "price",
+        "report",
+        "saigon",
+        "vietnam",
+        "stock"
+      ],
+      "examples": [
+        "Following is a weekly listing of unaudited net asset value of closed-end investment fund shares as reported by the companies through the Association of Closed-End Investment Companies at the close of ",
+        "LONDON, MONTH NUM -- South African gold-mining shares advanced sharply on the stock market here today as the price of the metal rose on the London bullion market. Elsewhere, prices remained buoyant an"
+      ]
+    },
+    {
+      "topic": 2,
+      "share": 0.1735,
+      "most_frequent": [
+        "new",
+        "york",
+        "night",
+        "city",
+        "program",
+        "hall",
+        "play",
+        "work"
+      ],
+      "most_distinctive": [
+        "new",
+        "night",
+        "york",
+        "city",
+        "hall",
+        "program",
+        "television",
+        "opera"
+      ],
+      "examples": [
+        "In a determined effort to avert a strike of musicians that could close all of Broadway's NUM stage shows, Mayor Wagner kept labor and management negotiating all day at City Hall, and, after an evening",
+        "The strong undertone of consumer demand is heartening to retailers as they prepare for spring and Easter business. A good season is ahead, most retailers agree, even though soft goods merchants expect"
+      ]
+    },
+    {
+      "topic": 1,
+      "share": 0.1432,
+      "most_frequent": [
+        "street",
+        "man",
+        "old",
+        "daughter",
+        "die",
+        "write",
+        "story",
+        "son"
+      ],
+      "most_distinctive": [
+        "street",
+        "write",
+        "story",
+        "die",
+        "church",
+        "daughter",
+        "book",
+        "man"
+      ],
+      "examples": [
+        "The NUM-story and penthouse apartment building at NUM East NUM Street, between Fifth and Madison Avenues, has been purchased by David W. Frankel, realty investor. The building contains NUM apartments ",
+        "NOTHING succeeds like executive success. And the advertisement reads, \"Know the pleasure of an EXECUTIVE HAIRCUT.\" Lured by this bit of Madison Avenue business, a Visitor recently found himself talkin"
+      ]
+    },
+    {
+      "topic": 4,
+      "share": 0.1248,
+      "most_frequent": [
+        "new",
+        "bank",
+        "art",
+        "white",
+        "state",
+        "federal",
+        "theater",
+        "hold"
+      ],
+      "most_distinctive": [
+        "bank",
+        "art",
+        "theater",
+        "white",
+        "museum",
+        "water",
+        "loan",
+        "hong"
+      ],
+      "examples": [
+        "Daily average borrowings by member banks of the Federal Reserve System rose $NUM to $NUM in the week ended Wednesday, the Federal Reserve Bank of New York reported yesterday. Daily average reserves in",
+        "Daily average borrowings by member banks of the Federal Reserve System declined $NUM to $NUM in the week ended on Wednesday, the Federal Reserve Bank of New York reported yesterday. Daily average rese"
+      ]
+    }
+  ],
+  "1970": [
+    {
+      "topic": 3,
+      "share": 0.1436,
+      "most_frequent": [
+        "new",
+        "york",
+        "game",
+        "victory",
+        "run",
+        "national",
+        "win",
+        "old"
+      ],
+      "most_distinctive": [
+        "game",
+        "victory",
+        "run",
+        "league",
+        "team",
+        "score",
+        "tonight",
+        "san"
+      ],
+      "examples": [
+        "The first men's tennis tournament of the indoor season is the New Jersey State championship starting MONTH NUM at the Eastern Clay Indoor Club here. And the people running it have done a wise thing: t",
+        "MIAMI, MONTH NUM -- David Bailey, who caught more passes for Alabama last year than the Tide completed this season, may become the key figure in next Saturday night's national collegiate title game wi"
+      ]
+    },
+    {
+      "topic": 5,
+      "share": 0.1127,
+      "most_frequent": [
+        "president",
+        "washington",
+        "state",
+        "soviet",
+        "union",
+        "country",
+        "ford",
+        "car"
+      ],
+      "most_distinctive": [
+        "president",
+        "soviet",
+        "ford",
+        "union",
+        "car",
+        "washington",
+        "iran",
+        "train"
+      ],
+      "examples": [
+        "Hijacking. The President took two actions to combat international air hijacking. He sent a letter to Walter Binaghi, president of the International Civil Aviation Organization in Montreal, endorsing r",
+        "Negotiations to end the Long Island Rail Road strike were suspended indefinitely yester day. A NUM-minute bargaining ses sion at the International Hotel at Kennedy International Air port ended with ne"
+      ]
+    },
+    {
+      "topic": 6,
+      "share": 0.1084,
+      "most_frequent": [
+        "state",
+        "federal",
+        "court",
+        "charge",
+        "washington",
+        "percent",
+        "new",
+        "district"
+      ],
+      "most_distinctive": [
+        "percent",
+        "charge",
+        "court",
+        "federal",
+        "state",
+        "district",
+        "democratic",
+        "judge"
+      ],
+      "examples": [
+        "The Socialist Workers party filed a lawsuit in Federal court here yesterday, seeking more than $NUM-million in damages from President Nixon and other Government officials on charges of violating the p",
+        "Mrs. William F. Ryan last night sought and won the Liberal party nomination for the NUM Congressional District seat held by her late husband -- despite the pleas of some close Democratic political ass"
+      ]
+    },
+    {
+      "topic": 8,
+      "share": 0.1057,
+      "most_frequent": [
+        "die",
+        "new",
+        "old",
+        "theater",
+        "university",
+        "home",
+        "night",
+        "hospital"
+      ],
+      "most_distinctive": [
+        "die",
+        "theater",
+        "hospital",
+        "gas",
+        "energy",
+        "university",
+        "dance",
+        "home"
+      ],
+      "examples": [
+        "France exploded the first nuclear device of her current series at Mururoa, an atoll in the South Pacific. The explosion occurred at NUM P.M. yesterday, New York time. The controversial test series got",
+        "Blacks suffer so many disadvantages that one wonders when black fiction will begin to imitate black life and turn disadvantages into style. For what American fiction needs more than anything else is s"
+      ]
+    },
+    {
+      "topic": 2,
+      "share": 0.1011,
+      "most_frequent": [
+        "night",
+        "book",
+        "hall",
+        "old",
+        "music",
+        "know",
+        "new",
+        "man"
+      ],
+      "most_distinctive": [
+        "book",
+        "music",
+        "hall",
+        "night",
+        "write",
+        "star",
+        "know",
+        "century"
+      ],
+      "examples": [
+        "Children including those too young to attend school are great audiences and listeners, if given a chance. Isaac Bashevis Singer, who won the National Book Award for children's literature last week, ex",
+        "AT a taping of his show not long ago, television's number-one variety hour comedy star was waiting to be discovered by the camera. A God-like voice from the control room urged silence. A floor manager"
+      ]
+    },
+    {
+      "topic": 1,
+      "share": 0.099,
+      "most_frequent": [
+        "new",
+        "state",
+        "york",
+        "city",
+        "mayor",
+        "washington",
+        "senator",
+        "president"
+      ],
+      "most_distinctive": [
+        "new",
+        "mayor",
+        "state",
+        "city",
+        "york",
+        "require",
+        "taxis",
+        "senator"
+      ],
+      "examples": [
+        "WASHINGTON, MONTH NUM -- A welfare bill that would couple the concept of President Nixon's family assistance plan with a first step toward Federal assumption of the states welfare costs is taking shap",
+        "President Nixon's family assistance plan inevitably rests on certain imponderables. It is designed to put a financial floor under low-income families, including those who now work but receive inadequa"
+      ]
+    },
+    {
+      "topic": 9,
+      "share": 0.0985,
+      "most_frequent": [
+        "new",
+        "york",
+        "company",
+        "city",
+        "corporation",
+        "business",
+        "bank",
+        "high"
+      ],
+      "most_distinctive": [
+        "new",
+        "company",
+        "york",
+        "corporation",
+        "business",
+        "city",
+        "bank",
+        "decline"
+      ],
+      "examples": [
+        "A revised capital budget for New York City was adopted early today, but two possible problems were built into it -a threatened mayoral veto over restrictions on some spending and a possible confrontat",
+        "George L. Shinn, chairman of the First Boston Corporation, has been elected a director of The New York Times Company, the company announced yesterday. He will be nominated to a full oneyear term as a "
+      ]
+    },
+    {
+      "topic": 0,
+      "share": 0.0978,
+      "most_frequent": [
+        "american",
+        "oil",
+        "share",
+        "report",
+        "company",
+        "los",
+        "cent",
+        "angeles"
+      ],
+      "most_distinctive": [
+        "share",
+        "los",
+        "angeles",
+        "oil",
+        "moscow",
+        "quarter",
+        "report",
+        "american"
+      ],
+      "examples": [
+        "The Southern California Edison Company reported yesterday gains in operating revenues and net income for the MONTH quarter and the first half. Jack K. Norton, chairman and chief executive officer, pla",
+        "The Texas Utilities Company and subsidiaries reported gains in operating revenues and net income yesterday for the final quarter of NUM and for the full year. The preliminary annual report placed oper"
+      ]
+    },
+    {
+      "topic": 7,
+      "share": 0.0668,
+      "most_frequent": [
+        "school",
+        "board",
+        "high",
+        "member",
+        "white",
+        "washington",
+        "south",
+        "black"
+      ],
+      "most_distinctive": [
+        "school",
+        "board",
+        "africa",
+        "intelligence",
+        "education",
+        "jimmy",
+        "high",
+        "door"
+      ],
+      "examples": [
+        "Four members of the District NUM Community School Board appealed yesterday to the City Board of Education to overrule Monday night's decision by Chancellor Harvey B. Scribner reassigning NUM black chi",
+        "NAIROBI, Kenya, MONTH NUM -The decision by President Idi Amin of Uganda to send an official delegation to South Africa is a new success for the \"outward policy\" of whiteruled South Africa and a small "
+      ]
+    },
+    {
+      "topic": 4,
+      "share": 0.0663,
+      "most_frequent": [
+        "united",
+        "son",
+        "states",
+        "daughter",
+        "carter",
+        "marry",
+        "announce",
+        "washington"
+      ],
+      "most_distinctive": [
+        "son",
+        "daughter",
+        "united",
+        "carter",
+        "marry",
+        "states",
+        "engagement",
+        "nations"
+      ],
+      "examples": [
+        "In the Britton United Methodist Church here this afternoon, Miss Joy Ruth Jackson, daughter of James Denton Jackson and Mrs. Joseph David Lee, both of Oklahoma City, was married to Alfred Lee Loomis B",
+        "LARCHMONT, N.Y., MONTH NUM--Mr. and Mrs. Stanley H. Rose of Larchmont have announced the engagement of their daughter, Miss Elizabeth Ann Rose, to William Frederick Carey NUM, son of Mr. and Mrs. Will"
+      ]
+    }
+  ],
+  "1980": [
+    {
+      "topic": 2,
+      "share": 0.1626,
+      "most_frequent": [
+        "president",
+        "soviet",
+        "reagan",
+        "united",
+        "man",
+        "woman",
+        "house",
+        "official"
+      ],
+      "most_distinctive": [
+        "president",
+        "soviet",
+        "party",
+        "leader",
+        "woman",
+        "campaign",
+        "police",
+        "reagan"
+      ],
+      "examples": [
+        "Former Vice President Walter F. Mondale's lead over Senator John Glenn of Ohio in the race for the Democratic Presidential nomination has narrowed, according to the latest Gallup Poll. The survey, con",
+        "International Prime Minister Menachem Begin arrived in Washington for talks with President Reagan amid signs that the Reagan Administration was divided on how to react to the Israeli military moves in"
+      ]
+    },
+    {
+      "topic": 3,
+      "share": 0.1616,
+      "most_frequent": [
+        "company",
+        "corporation",
+        "percent",
+        "new",
+        "united",
+        "president",
+        "price",
+        "states"
+      ],
+      "most_distinctive": [
+        "company",
+        "corporation",
+        "percent",
+        "price",
+        "market",
+        "executive",
+        "bank",
+        "stock"
+      ],
+      "examples": [
+        "A key adviser to the Nicaraguan rebels said today that they would use American military aid, if it is approved, to create secure supply lines inside Nicaragua and to acquire anti-aircraft weapons, lon",
+        "The idea of freezing the nuclear arsenals of the United States and the Soviet Union at their present levels has the support of NUM percent of the American public, according to a New York Times/CBS New"
+      ]
+    },
+    {
+      "topic": 7,
+      "share": 0.1553,
+      "most_frequent": [
+        "court",
+        "old",
+        "new",
+        "state",
+        "city",
+        "federal",
+        "die",
+        "people"
+      ],
+      "most_distinctive": [
+        "court",
+        "die",
+        "old",
+        "hospital",
+        "judge",
+        "law",
+        "health",
+        "state"
+      ],
+      "examples": [
+        "The State Legislature will return to the capital on MONTH NUM and may attempt to override Governor Carey's veto of a bill to reform the state's property-tax assessment laws, legislative aides confirme",
+        "WASHINGTON (AP) - President Carter today appointed Nicholas Figueroa, a deputy police commissioner in New York City, as a member of the National Highway Safety Advisory Commission. Commissioner Figuer"
+      ]
+    },
+    {
+      "topic": 0,
+      "share": 0.1483,
+      "most_frequent": [
+        "new",
+        "york",
+        "city",
+        "editor",
+        "state",
+        "official",
+        "island",
+        "long"
+      ],
+      "most_distinctive": [
+        "new",
+        "york",
+        "editor",
+        "city",
+        "island",
+        "long",
+        "mayor",
+        "article"
+      ],
+      "examples": [
+        "Iraq said its warplanes carried out NUM bombing missions today in a \"daring coordinated\" attack that destroyed military targets throughout Iran's southern oil province of Khuzistan. An Iraqi high comm",
+        "Nobody went thirsty, but for eight months northern New Jersey residents lived with the strictest water-use curbs in the tristate area. However, heavy MONTH rains brought a \"dramatic, astounding\" recov"
+      ]
+    },
+    {
+      "topic": 5,
+      "share": 0.1374,
+      "most_frequent": [
+        "game",
+        "league",
+        "team",
+        "national",
+        "old",
+        "season",
+        "new",
+        "win"
+      ],
+      "most_distinctive": [
+        "game",
+        "league",
+        "team",
+        "season",
+        "national",
+        "football",
+        "car",
+        "win"
+      ],
+      "examples": [
+        "The Edmonton Oilers kept the Islanders from clinching their Stanley Cup quarterfinal series tonight by scoring a NUM-NUM victory at Nassau Coliseum. The Islanders still lead the four-of-seven-game ser",
+        "Coast Guard cutters sped through rough seas off the New Jersey coast last night to rescue a foundering chartered fishing boat with NUM people aboard, authorities said. A Coast Guard spokesman said fou"
+      ]
+    },
+    {
+      "topic": 6,
+      "share": 0.0987,
+      "most_frequent": [
+        "new",
+        "night",
+        "music",
+        "theater",
+        "hall",
+        "play",
+        "dance",
+        "work"
+      ],
+      "most_distinctive": [
+        "music",
+        "hall",
+        "theater",
+        "dance",
+        "night",
+        "performance",
+        "concert",
+        "friday"
+      ],
+      "examples": [
+        "ARTHUR SIEGEL, a pianist, singer and songwriter whose songs include \"Love Is a Simple Thing\" and Eartha Kitt's hit \"Monotonous,\" has been singing, playing and talking his way through an adventurous re",
+        "AS usual, this time of year brings an avalanche of debuts and cast changes in dance. At American Ballet Theater on Saturday night, these included Ross Stretton's New York debut as Albrecht, partnering"
+      ]
+    },
+    {
+      "topic": 4,
+      "share": 0.0874,
+      "most_frequent": [
+        "son",
+        "daughter",
+        "new",
+        "marry",
+        "york",
+        "robert",
+        "john",
+        "announce"
+      ],
+      "most_distinctive": [
+        "son",
+        "daughter",
+        "marry",
+        "robert",
+        "york",
+        "new",
+        "david",
+        "engagement"
+      ],
+      "examples": [
+        "Ernest H. Martin and Nancy Guild Martin of New York and Los Angeles, have announced the engagement of their daughter, Cecilia Martin, to Joseph Slade White, son of the late Mr. and Mrs. Edward S. Whit",
+        "The rain was steady, the temperature was NUM degrees and the clock at Shea Stadium read NUM when the fifth annual New York Road Runners Club NUM-mile invitation run got off yesterday evening to the cl"
+      ]
+    },
+    {
+      "topic": 1,
+      "share": 0.0486,
+      "most_frequent": [
+        "share",
+        "net",
+        "inc",
+        "company",
+        "report",
+        "earn",
+        "qtr",
+        "bnum"
+      ],
+      "most_distinctive": [
+        "net",
+        "share",
+        "inc",
+        "earn",
+        "qtr",
+        "bnum",
+        "report",
+        "loss"
+      ],
+      "examples": [
+        "*NUM*** COMPANY REPORTS ** *NUM*MAGICSILK INC (AMEX) Qtr to MONTH NUM NUM NUM Revenue NUM NUM Net inc bNUM cNUM Share earns .NUM .NUM Shares outst NUM NUM NUMmo rev NUM NUM Net inc bNUM cNUM Share ear",
+        "*NUM*** COMPANY REPORTS ** *NUM*WESTERN DIGITAL CORP (AMEX) Qtr to MONTH NUM NUM NUM Revenue NUM NUM Net inc bNUM cNUM Share earns .NUM .NUM NUMmo rev NUM NUM Net inc bNUM cNUM Share earns NUM .NUM Sh"
+      ]
+    }
+  ],
+  "1990": [
+    {
+      "topic": 1,
+      "share": 0.141,
+      "most_frequent": [
+        "new",
+        "federal",
+        "president",
+        "editor",
+        "official",
+        "state",
+        "article",
+        "york"
+      ],
+      "most_distinctive": [
+        "federal",
+        "court",
+        "president",
+        "official",
+        "article",
+        "case",
+        "new",
+        "judge"
+      ],
+      "examples": [
+        "Seagate Technology introduced new products today in an effort to regain lost ground in the disk drive industry. The products include the company's first NUM- inch-diameter disk drive and a NUM-inch dr",
+        "The Bush Administration has decided not to comply with a House subcommittee subpoena for a Justice Department legal document and is preparing to assert executive privilege in support of its stand, Gov"
+      ]
+    },
+    {
+      "topic": 0,
+      "share": 0.1339,
+      "most_frequent": [
+        "new",
+        "man",
+        "police",
+        "city",
+        "editor",
+        "old",
+        "woman",
+        "york"
+      ],
+      "most_distinctive": [
+        "police",
+        "man",
+        "woman",
+        "city",
+        "old",
+        "apartment",
+        "new",
+        "editor"
+      ],
+      "examples": [
+        "NEW YORK CITY TRANSIT FARE CARDS FACING DELAYS The automated fare system due to open early next year in the city's buses and subway stations has encountered delays and cost overruns because of design ",
+        "A woman was killed and the pregnant driver of another car was critically injured when their two vehicles collided on a busy local street, the police said. Doctors at Nassau County Medical Center who t"
+      ]
+    },
+    {
+      "topic": 2,
+      "share": 0.1045,
+      "most_frequent": [
+        "beloved",
+        "die",
+        "late",
+        "son",
+        "wife",
+        "daughter",
+        "marry",
+        "david"
+      ],
+      "most_distinctive": [
+        "beloved",
+        "wife",
+        "late",
+        "son",
+        "daughter",
+        "marry",
+        "father",
+        "die"
+      ],
+      "examples": [
+        "Marjorie Ellen Howard, the daughter of Mr. and Mrs. William J. Howard of Scarsdale, N.Y., was married last night to Paul Michael Matchen, the son of Nancy Burger of White Plains. Rabbi Richard Jacobs ",
+        "Jennifer Faye Solomon, the daughter of Mr. and Mrs. Robert M. Solomon of Washington, was married there last evening to William Harry Feingold, the son of Richard Feingold of Berkeley, Calif. Rabbi Jos"
+      ]
+    },
+    {
+      "topic": 6,
+      "share": 0.1026,
+      "most_frequent": [
+        "team",
+        "season",
+        "game",
+        "league",
+        "coach",
+        "win",
+        "play",
+        "player"
+      ],
+      "most_distinctive": [
+        "team",
+        "season",
+        "game",
+        "league",
+        "coach",
+        "win",
+        "player",
+        "baseball"
+      ],
+      "examples": [
+        "Baseball American League MINNESOTA TWINS -- Agreed to terms with Kirby Puckett, outfielder, on a five-year contract. National League CINCINNATI REDS -- Waived Mickey Brantley, outfielder. HOUSTON ASTR",
+        "In the final minute of a dramatic victory on Wednesday, the Portland Trail Blazers did something they have done throughout the playoffs. They turned over their offense to Terry Porter. And Porter resp"
+      ]
+    },
+    {
+      "topic": 8,
+      "share": 0.1016,
+      "most_frequent": [
+        "united",
+        "clinton",
+        "president",
+        "states",
+        "american",
+        "trade",
+        "money",
+        "editor"
+      ],
+      "most_distinctive": [
+        "clinton",
+        "united",
+        "trade",
+        "states",
+        "money",
+        "president",
+        "american",
+        "nato"
+      ],
+      "examples": [
+        "To the Editor: The Senate has passed a strong Congressional campaign finance bill prodded by the savings and loan scandal, in which large campaign contributions from the savings and loan industry infl",
+        "Responding to public criticism over perks and waste, Congress has set up a bipartisan House-Senate commission to try to increase efficiency and cut costs. The House gave final approval to the commissi"
+      ]
+    },
+    {
+      "topic": 9,
+      "share": 0.0988,
+      "most_frequent": [
+        "husband",
+        "street",
+        "new",
+        "house",
+        "old",
+        "internet",
+        "american",
+        "dance"
+      ],
+      "most_distinctive": [
+        "husband",
+        "internet",
+        "street",
+        "dance",
+        "avenue",
+        "house",
+        "own",
+        "museum"
+      ],
+      "examples": [
+        "Branford, Conn. NUM NUM Waterside Road NUM-bedroom, NUM NUM-bath, NUM-year-old colonial; large screened porch, pine floors, water views; taxes $NUM. Darien, Conn. NUM NUM Indian Trail. NUM-bedroom, NU",
+        "Allendale NUM NUM West Crescent Avenue NUM-bedroom, NUM NUM-bath, NUM-year-old ranch; deck, security system, eat-in-kitchen; taxes $NUM. Edison NUM NUM Dale Drive NUM-bedroom, NUM-bath, NUM-year-old r"
+      ]
+    },
+    {
+      "topic": 7,
+      "share": 0.0937,
+      "most_frequent": [
+        "new",
+        "york",
+        "devoted",
+        "city",
+        "work",
+        "art",
+        "president",
+        "los"
+      ],
+      "most_distinctive": [
+        "devoted",
+        "new",
+        "york",
+        "los",
+        "angeles",
+        "city",
+        "table",
+        "art"
+      ],
+      "examples": [
+        "State Senator Roy M. Goodman took no chances when his legislative counsel and fellow Republican, Andrew S. Eristoff, faced a stiff race for election to the New York City Council two weeks ago. He vote",
+        "The Presidential campaigners have scheduled these television appearances in coming days: President Bush TODAY: NUM A.M., CBS (Channel NUM in New York), \"CBS This Morning.\" TODAY: NUM P.M., WWOR (Chann"
+      ]
+    },
+    {
+      "topic": 5,
+      "share": 0.0932,
+      "most_frequent": [
+        "new",
+        "company",
+        "york",
+        "price",
+        "business",
+        "stock",
+        "american",
+        "mourn"
+      ],
+      "most_distinctive": [
+        "mourn",
+        "price",
+        "company",
+        "course",
+        "rudolph",
+        "deal",
+        "account",
+        "investment"
+      ],
+      "examples": [
+        "A map on Tuesday showing bond ratings for each state misstated New York's rating. Moody's Investors Services gives New York's general obligation bonds a rating of A; it is the state's appropriation-ba",
+        "Adjustable-rate mortgage funds were created a few years ago as a lower-risk version of Ginnie Mae funds, for which refinancings can cause high-rate mortgages to be replaced with lower-rate ones. Homeo"
+      ]
+    },
+    {
+      "topic": 4,
+      "share": 0.073,
+      "most_frequent": [
+        "school",
+        "university",
+        "student",
+        "college",
+        "high",
+        "state",
+        "come",
+        "percent"
+      ],
+      "most_distinctive": [
+        "school",
+        "student",
+        "college",
+        "university",
+        "northern",
+        "high",
+        "california",
+        "yankees"
+      ],
+      "examples": [
+        "Under an early-retire ment plan offered to meet a budget crisis, the University of California system will lose NUM faculty members. Thirty-two percent of the eligible faculty members and NUM percent o",
+        "Factory orders for manufactured goods in MONTH took their steepest one-month plunge on record, the Commerce Department said today in yet another report reflecting a weakening industrial sector. The de"
+      ]
+    },
+    {
+      "topic": 3,
+      "share": 0.0577,
+      "most_frequent": [
+        "mother",
+        "love",
+        "company",
+        "share",
+        "brother",
+        "loss",
+        "report",
+        "percent"
+      ],
+      "most_distinctive": [
+        "mother",
+        "love",
+        "brother",
+        "share",
+        "loss",
+        "quarter",
+        "company",
+        "steven"
+      ],
+      "examples": [
+        "*NUM*** COMPANY REPORTS ** *NUM* Cycare Systems (NYSE) Qtr to MONTH NUM NUM NUM Revenue NUM NUM Net loss bNUM cNUM Share earns - .NUM NUMmo rev NUM NUM Net loss bNUM cNUM Share earns - .NUM b-Included",
+        "*NUM*** COMPANY REPORTS ** *NUM* NL Industries (NYSE) Qtr to MONTH NUM NUM NUM Revenue NUM NUM Net inc bNUM cNUM Share earns .NUM .NUM Shares outst NUM NUM Yr rev NUM NUM Net inc bNUM cNUM Share earns"
+      ]
+    }
+  ],
+  "2000": [
+    {
+      "topic": 2,
+      "share": 0.3183,
+      "most_frequent": [
+        "new",
+        "state",
+        "city",
+        "york",
+        "house",
+        "editor",
+        "work",
+        "news"
+      ],
+      "most_distinctive": [
+        "new",
+        "state",
+        "city",
+        "obama",
+        "house",
+        "york",
+        "news",
+        "police"
+      ],
+      "examples": [
+        "MANHATTAN GREENWICH VILLAGE $NUM million NUM East NUM Street (Stewart House) NUM-bedroom, NUM-bath, NUM-sq.-ft. co-op in a post-World War II building; NUM-hr. doormen; dining area, renovated kitchen a",
+        "Five museums -- the Metropolitan Museum, the National Gallery of Art in Washington, the J. Paul Getty Museum, the St. Louis Art Museum and the Los Angeles County Museum of Art -- bought old master pai"
+      ]
+    },
+    {
+      "topic": 3,
+      "share": 0.2077,
+      "most_frequent": [
+        "united",
+        "states",
+        "company",
+        "president",
+        "american",
+        "world",
+        "government",
+        "group"
+      ],
+      "most_distinctive": [
+        "united",
+        "states",
+        "government",
+        "business",
+        "company",
+        "bush",
+        "american",
+        "world"
+      ],
+      "examples": [
+        "As the United States pressed an ambitious effort to cement Middle East peace diplomacy with economic reform and free trade, Secretary of State Colin L. Powell urged the Palestinians and Israelis today",
+        "Following is the text of a statement released by the Federal Reserve yesterday after the Fed's monetary policy panel, the Federal Open Market Committee, voted to leave the benchmark rate unchanged: Th"
+      ]
+    },
+    {
+      "topic": 0,
+      "share": 0.1395,
+      "most_frequent": [
+        "new",
+        "school",
+        "theater",
+        "play",
+        "high",
+        "world",
+        "company",
+        "college"
+      ],
+      "most_distinctive": [
+        "theater",
+        "school",
+        "college",
+        "production",
+        "play",
+        "high",
+        "speak",
+        "acre"
+      ],
+      "examples": [
+        "After opening the NUM season of the Mostly Mozart Festival with a free outdoor concert on Monday at Lincoln Center's Damrosch Park, the conductor Gerard Schwarz took the festival orchestra back to its",
+        "Hurt by high costs and a decline in smoking, Japan Tobacco Inc. will speed up job cuts and other restructuring steps to increase profit. JT, which controls about NUM percent of Japan's tobacco market,"
+      ]
+    },
+    {
+      "topic": 4,
+      "share": 0.1349,
+      "most_frequent": [
+        "beloved",
+        "love",
+        "die",
+        "wife",
+        "late",
+        "mother",
+        "husband",
+        "father"
+      ],
+      "most_distinctive": [
+        "beloved",
+        "love",
+        "wife",
+        "die",
+        "mother",
+        "late",
+        "husband",
+        "father"
+      ],
+      "examples": [
+        "STEIGER-William. On MONTH NUM, NUM. Beloved husband of Rae. Loving father of Carol, stepfather of Roz, Norma & Paul. Dear brother of Arthur. Adoring grandfather of Richard, Michael, Lauren, Marc, Heat",
+        "DONOVAN--Michael Patrick, of East Rockaway on MONTH NUM, NUM. Beloved husband of Rita. Loving father of Mary Ellen Gilgan and her husband Kevin, and Michael and his wife Hanne. Cherished grandfather o"
+      ]
+    },
+    {
+      "topic": 5,
+      "share": 0.1211,
+      "most_frequent": [
+        "new",
+        "sunday",
+        "york",
+        "night",
+        "island",
+        "game",
+        "old",
+        "film"
+      ],
+      "most_distinctive": [
+        "sunday",
+        "new",
+        "island",
+        "film",
+        "night",
+        "game",
+        "study",
+        "jewish"
+      ],
+      "examples": [
+        "The Treasury's schedule of financing this week includes Monday's regular weekly auction of new three- and six-month bills and an auction of four-week bills on Tuesday. According to traders, at the clo",
+        "The Treasury's schedule of financing this week included Monday's regular weekly auction of new three- and six-month bills and an auction of four-week bills on Tuesday. According to traders, at the clo"
+      ]
+    },
+    {
+      "topic": 1,
+      "share": 0.0786,
+      "most_frequent": [
+        "board",
+        "member",
+        "mourn",
+        "national",
+        "staff",
+        "passing",
+        "american",
+        "league"
+      ],
+      "most_distinctive": [
+        "board",
+        "mourn",
+        "staff",
+        "member",
+        "passing",
+        "extend",
+        "jeffrey",
+        "sympathy"
+      ],
+      "examples": [
+        "SILVERMAN-Debbie. The Sisters of the Sigma Delta Tau Sorority, Alpha Chapter, Cornell University mourn the profound loss of our esteemed and storied alumni member and past president ('NUM) Debbie Silv",
+        "CULLMAN--Dorothy. The Trustees and staff of The Metropolitan Museum of Art mourn the loss of treasured benefactor Dorothy Cullman. Over the past NUM years she and her husband Lewis, through their foun"
+      ]
+    }
+  ],
+  "2010": [
+    {
+      "topic": 3,
+      "share": 0.3316,
+      "most_frequent": [
+        "new",
+        "york",
+        "city",
+        "play",
+        "know",
+        "sunday",
+        "season",
+        "work"
+      ],
+      "most_distinctive": [
+        "new",
+        "york",
+        "play",
+        "city",
+        "season",
+        "night",
+        "sunday",
+        "game"
+      ],
+      "examples": [
+        "The Baryshnikov Arts Center's spring NUM performance season, running MONTH NUM to MONTH NUM, will include several premieres by international artists from the worlds of theater, dance, music and film. ",
+        "MONTH has become a dependable time for grass-roots new-music initiatives. On Tuesday the East Village collective INCUBATOR ARTS PROJECT opens MONTH Days, a five-concert series that offers familiar fac"
+      ]
+    },
+    {
+      "topic": 2,
+      "share": 0.2372,
+      "most_frequent": [
+        "company",
+        "united",
+        "states",
+        "president",
+        "article",
+        "bank",
+        "come",
+        "wednesday"
+      ],
+      "most_distinctive": [
+        "united",
+        "states",
+        "company",
+        "president",
+        "bank",
+        "federal",
+        "obama",
+        "financial"
+      ],
+      "examples": [
+        "As my colleagues Miguel Helft and David Barboza report, in a post on Google's official blog on Monday, David Drummond, the company's senior vice president and chief legal officer, announced, \"today we",
+        "According to a report released Wednesday by the Nielsen Company, a market research firm, NUM percent of all mobile phones in the United States are smartphones as customers move away from standard-issu"
+      ]
+    },
+    {
+      "topic": 0,
+      "share": 0.1555,
+      "most_frequent": [
+        "beloved",
+        "wife",
+        "love",
+        "husband",
+        "die",
+        "mother",
+        "late",
+        "survive"
+      ],
+      "most_distinctive": [
+        "wife",
+        "beloved",
+        "love",
+        "husband",
+        "survive",
+        "mother",
+        "father",
+        "devoted"
+      ],
+      "examples": [
+        "BENIS--Martin. Extraordinary husband, father, brother, stepfather, professor died MONTH NUM, NUM. Martin lives in all our hearts: Wife Marie Jean; sons John and Tony; daughter Valerie; sister Harriett",
+        "MOSBERG--Norman. Beloved husband of the late Libby nee Fein. Loving father of Bruce (Becky), Gary (Freda) and Jamie (Lisa). Cherished grandfather of Paige, lanna, Blair, Bali and Cruise. Devoted broth"
+      ]
+    },
+    {
+      "topic": 1,
+      "share": 0.1129,
+      "most_frequent": [
+        "die",
+        "bear",
+        "new",
+        "york",
+        "university",
+        "school",
+        "graduate",
+        "home"
+      ],
+      "most_distinctive": [
+        "bear",
+        "die",
+        "graduate",
+        "university",
+        "school",
+        "college",
+        "york",
+        "new"
+      ],
+      "examples": [
+        "MANNY--James C.,of Harpswell, Maine died MONTH NUM. Jim was born in New York City on MONTH NUM, NUM. He was a graduate of the Buckley School, St. Paul's School, Yale University and Harvard Business Sc",
+        "McKENNA--Jeremiah B. NUM, died Tuesday, MONTH NUM, NUM in New Milford, CT following a long illness. Upon graduating from Columbia University Law School, Jerry served as Assistant D.A. for Manhattan Di"
+      ]
+    },
+    {
+      "topic": 5,
+      "share": 0.1026,
+      "most_frequent": [
+        "mourn",
+        "friend",
+        "passing",
+        "family",
+        "member",
+        "board",
+        "loss",
+        "staff"
+      ],
+      "most_distinctive": [
+        "mourn",
+        "passing",
+        "friend",
+        "member",
+        "board",
+        "family",
+        "loss",
+        "staff"
+      ],
+      "examples": [
+        "SCHWARTZ--Irene. The Trustees and Staff of the New-York Historical Society express great sympathy and sadness on the passing of Irene Schwartz, beloved wife of our treasured trustee, Bernard Schwartz,",
+        "BROWN--Robert. The Officers, Board of Governors and members of Metropolis Country Club mourn the passing of our esteemed honorary life member, Robert Brown and extend our heartfelt condolences to his "
+      ]
+    },
+    {
+      "topic": 4,
+      "share": 0.0602,
+      "most_frequent": [
+        "service",
+        "love",
+        "ellen",
+        "funeral",
+        "jane",
+        "pass",
+        "rabbi",
+        "memorial"
+      ],
+      "most_distinctive": [
+        "ellen",
+        "laura",
+        "service",
+        "jane",
+        "rabbi",
+        "barry",
+        "jennifer",
+        "harold"
+      ],
+      "examples": [
+        "AXELROD--Leon, NUM, passed away on MONTH NUM at his home in Palm Beach, Florida. Active and vigorous and an inspiration to his family and friends throughout his life, Leon embodied the creative spirit",
+        "BLANK--Robert S. There are no words to adequately describe Bob and he leaves a void in those whose lives he touched. He cared deeply for people and his standards for everything he tackled throughout h"
+      ]
+    }
+  ]
+}

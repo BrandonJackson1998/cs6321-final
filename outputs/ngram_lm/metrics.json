@@ -1,0 +1,23 @@
+{
+  "model": "ngram_lm",
+  "lambdas_uni_bi_tri": [
+    0.7,
+    0.1,
+    0.2
+  ],
+  "vocab_size": 44158,
+  "val": {
+    "accuracy": 0.4407,
+    "macro_f1": 0.4421,
+    "mean_decades_off": 1.152,
+    "within_1_decade": 0.7571,
+    "n": 2800
+  },
+  "test": {
+    "accuracy": 0.4489,
+    "macro_f1": 0.4512,
+    "mean_decades_off": 1.131,
+    "within_1_decade": 0.7518,
+    "n": 2800
+  }
+}

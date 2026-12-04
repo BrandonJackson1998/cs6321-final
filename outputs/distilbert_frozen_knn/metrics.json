@@ -1,0 +1,18 @@
+{
+  "model": "distilbert_frozen_knn",
+  "k": 25,
+  "val": {
+    "accuracy": 0.3489,
+    "macro_f1": 0.3466,
+    "mean_decades_off": 1.579,
+    "within_1_decade": 0.6511,
+    "n": 2800
+  },
+  "test": {
+    "accuracy": 0.3596,
+    "macro_f1": 0.3564,
+    "mean_decades_off": 1.55,
+    "within_1_decade": 0.6621,
+    "n": 2800
+  }
+}

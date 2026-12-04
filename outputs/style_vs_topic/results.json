@@ -1,0 +1,52 @@
+{
+  "text": {
+    "C": 2,
+    "test": {
+      "accuracy": 0.4718,
+      "macro_f1": 0.4697,
+      "mean_decades_off": 1.23,
+      "within_1_decade": 0.7539,
+      "n": 2800
+    }
+  },
+  "no_dateline": {
+    "C": 2,
+    "test": {
+      "accuracy": 0.4282,
+      "macro_f1": 0.4245,
+      "mean_decades_off": 1.39,
+      "within_1_decade": 0.7146,
+      "n": 2800
+    }
+  },
+  "ner_masked": {
+    "C": 5,
+    "test": {
+      "accuracy": 0.4446,
+      "macro_f1": 0.4423,
+      "mean_decades_off": 1.338,
+      "within_1_decade": 0.7279,
+      "n": 2800
+    }
+  },
+  "style_only": {
+    "C": 1,
+    "test": {
+      "accuracy": 0.3621,
+      "macro_f1": 0.3582,
+      "mean_decades_off": 2.014,
+      "within_1_decade": 0.6289,
+      "n": 2800
+    }
+  },
+  "topic_only": {
+    "C": 5,
+    "test": {
+      "accuracy": 0.4282,
+      "macro_f1": 0.4261,
+      "mean_decades_off": 1.668,
+      "within_1_decade": 0.6825,
+      "n": 2800
+    }
+  }
+}

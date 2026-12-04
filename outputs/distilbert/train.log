@@ -1,0 +1,62 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+W1125 16:17:14.795000 7134 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 19923.54it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+device=mps params=66,964,238 steps=2100
+  epoch 1 step 100/700 loss=2.4739 (25s)
+  epoch 1 step 200/700 loss=2.0316 (49s)
+  epoch 1 step 300/700 loss=1.5370 (73s)
+  epoch 1 step 400/700 loss=1.7766 (99s)
+  epoch 1 step 500/700 loss=1.5893 (124s)
+  epoch 1 step 600/700 loss=1.4646 (150s)
+  epoch 1 step 700/700 loss=1.2724 (177s)
+epoch 1 loss=1.8318 val_acc=0.4446
+  epoch 2 step 100/700 loss=1.3242 (211s)
+  epoch 2 step 200/700 loss=1.0787 (239s)
+  epoch 2 step 300/700 loss=1.0105 (267s)
+  epoch 2 step 400/700 loss=1.1655 (295s)
+  epoch 2 step 500/700 loss=0.9283 (324s)
+  epoch 2 step 600/700 loss=1.3378 (354s)
+  epoch 2 step 700/700 loss=1.0355 (383s)
+epoch 2 loss=1.2265 val_acc=0.5000
+  epoch 3 step 100/700 loss=1.2361 (422s)
+  epoch 3 step 200/700 loss=1.2430 (452s)
+  epoch 3 step 300/700 loss=0.9164 (481s)
+  epoch 3 step 400/700 loss=1.1084 (509s)
+  epoch 3 step 500/700 loss=0.9843 (535s)
+  epoch 3 step 600/700 loss=0.9747 (562s)
+  epoch 3 step 700/700 loss=0.9823 (588s)
+epoch 3 loss=0.9892 val_acc=0.5075
+{
+  "model": "distilbert",
+  "train_seconds": 602.3,
+  "val": {
+    "accuracy": 0.5075,
+    "macro_f1": 0.5027,
+    "mean_decades_off": 0.838,
+    "within_1_decade": 0.8357,
+    "n": 2800
+  },
+  "test": {
+    "accuracy": 0.5046,
+    "macro_f1": 0.5014,
+    "mean_decades_off": 0.832,
+    "within_1_decade": 0.8379,
+    "n": 2800
+  }
+}

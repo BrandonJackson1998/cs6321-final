@@ -1,0 +1,18 @@
+{
+  "model": "tfidf_knn",
+  "k": 50,
+  "val": {
+    "accuracy": 0.4082,
+    "macro_f1": 0.4013,
+    "mean_decades_off": 1.619,
+    "within_1_decade": 0.6968,
+    "n": 2800
+  },
+  "test": {
+    "accuracy": 0.4168,
+    "macro_f1": 0.4139,
+    "mean_decades_off": 1.672,
+    "within_1_decade": 0.6796,
+    "n": 2800
+  }
+}

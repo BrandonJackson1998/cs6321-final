@@ -1,0 +1,44 @@
+{
+  "model": "distilbert",
+  "checkpoint": "distilbert-base-uncased",
+  "column": "text",
+  "config": {
+    "epochs": 3,
+    "lr": 3e-05,
+    "batch_size": 32,
+    "max_len": 128,
+    "seed": 42
+  },
+  "train_seconds": 1043.8,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.6554,
+      "val_acc": 0.4596
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.1535,
+      "val_acc": 0.5189
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.9216,
+      "val_acc": 0.5218
+    }
+  ],
+  "val": {
+    "accuracy": 0.5218,
+    "macro_f1": 0.5213,
+    "mean_decades_off": 0.781,
+    "within_1_decade": 0.8486,
+    "n": 2800
+  },
+  "test": {
+    "accuracy": 0.5261,
+    "macro_f1": 0.5276,
+    "mean_decades_off": 0.787,
+    "within_1_decade": 0.8379,
+    "n": 2800
+  }
+}
