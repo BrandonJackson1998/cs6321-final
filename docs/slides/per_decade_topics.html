@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Per-decade LDA topics (verified)</title>
+<style>
+  body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: #18313b; background: #fffdf8; margin: 32px 48px; }
+  h1 { color: #164f59; border-bottom: 3px solid #d5973f; padding-bottom: 8px; font-size: 28px; }
+  p.sub { color: #5d6f73; font-size: 15px; margin-top: -6px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; margin-top: 14px; }
+  th, td { border: 1px solid #b8cece; padding: 7px 10px; text-align: left; vertical-align: top; }
+  th { background: #dcebea; color: #164f59; }
+  tr:nth-child(even) td { background: #f7fbfa; }
+  td.dec { font-weight: 700; white-space: nowrap; }
+  td.share { text-align: right; white-space: nowrap; }
+  .words { color: #7f8c8f; font-size: 13.5px; }
+  .ex { font-family: Georgia, serif; font-size: 13.5px; color: #33474d; }
+  .ok { color: #3d8b4f; font-weight: 700; } .mid { color: #c27b12; font-weight: 700; }
+  .note { margin-top: 18px; font-size: 14px; color: #5d6f73; }
+</style>
+</head>
+<body>
+<h1>What each decade talked about: per-decade LDA, verified</h1>
+<p class="sub">A separate LDA model per decade (k by coherence). One clear topic per decade, named by reading its two highest-scoring paragraphs.
+Shares are % of that decade's paragraphs; topics are not comparable across decades.</p>
+<table>
+  <tr><th>Decade</th><th>Verified topic</th><th>Share</th><th>Top distinctive words</th><th>Example paragraph (top-scoring)</th><th>Check</th></tr>
+  <tr><td class="dec">1850s</td><td>Letters to the editor</td><td class="share">19%</td><td class="words">york, new, times, editor, city, friend</td><td class="ex">“To the Editor of the New-York Daily Times: SIR: I beg to call your attention to unnecessary delay…”</td><td class="ok">✓</td></tr>
+  <tr><td class="dec">1860s</td><td>Government proceedings &amp; resolutions</td><td class="share">12%</td><td class="words">president, congress, member, convention, resolution, senate</td><td class="ex">“Gov. PARKER to-day sent a message to both Houses inclosing a copy of the joint resolution passed by Congress in regard to the Constitutional Amendment…”</td><td class="ok">✓</td></tr>
+  <tr><td class="dec">1870s</td><td>Evening society events</td><td class="share">16%</td><td class="words">street, evening, hall, avenue, church, work</td><td class="ex">“The usual monthly art reception at the Union League Club took place Thursday evening, and was well attended…”</td><td class="ok">✓</td></tr>
+  <tr><td class="dec">1880s</td><td>Police court &amp; crime</td><td class="share">13%</td><td class="words">court, judge, case, trial, police, arrest</td><td class="ex">“Michael McAdams, the fellow who shot Thomas F. McConnell… was arraigned at the Jefferson Market Police Court…”</td><td class="ok">✓</td></tr>
+  <tr><td class="dec">1890s</td><td>Party conventions &amp; candidates</td><td class="share">12%</td><td class="words">democratic, county, city, convention, candidate, republican</td><td class="ex">“The Republican Party, through its State Committee, will meet at the Fifth Avenue Hotel at noon to-day to choose time and place…”</td><td class="mid">~ (one example is a detective story)</td></tr>
+  <tr><td class="dec">1930s</td><td>Stock &amp; commodity markets</td><td class="share">19%</td><td class="words">cent, price, stock, market, report, exchange</td><td class="ex">“Stocks led a general rise in the financial markets yesterday. Wheat gained NUM to NUM cent a bushel; cotton rose…”</td><td class="ok">✓</td></tr>
+  <tr><td class="dec">1940s</td><td>Wartime &amp; post-war diplomacy</td><td class="share">18%</td><td class="words">united, states, government, foreign, paris, general</td><td class="ex">“The United States and Great Britain will begin discussing post-war economic reconstruction problems tomorrow…”</td><td class="ok">✓</td></tr>
+  <tr><td class="dec">1950s</td><td>Eisenhower-era politics</td><td class="share">20%</td><td class="words">president, washington, state, eisenhower, congress, senate</td><td class="ex">“Gordon Dean, former chairman of the Atomic Energy Commission, tonight hailed President Eisenhower's proposal…”</td><td class="ok">✓</td></tr>
+  <tr><td class="dec">1960s</td><td>Sports results</td><td class="share">20%</td><td class="words">united, states, win, tonight, game, team</td><td class="ex">“MONTREAL (UPI) -- The Montreal Canadiens scored four third-period goals to break up a tense struggle…”</td><td class="mid">~ (“united, states” are filler)</td></tr>
+  <tr><td class="dec">1970s</td><td>Sports results</td><td class="share">14%</td><td class="words">game, victory, run, league, team, score</td><td class="ex">“David Bailey, who caught more passes for Alabama last year than the Tide completed this season…”</td><td class="ok">✓</td></tr>
+  <tr><td class="dec">1980s</td><td>Presidential campaigns &amp; world leaders</td><td class="share">16%</td><td class="words">president, soviet, party, leader, woman, campaign</td><td class="ex">“Former Vice President Walter F. Mondale's lead over Senator John Glenn… in the race for the Democratic Presidential nomination has narrowed…”</td><td class="ok">✓</td></tr>
+  <tr><td class="dec">1990s</td><td>Wedding announcements</td><td class="share">10%</td><td class="words">beloved, wife, late, son, daughter, marry</td><td class="ex">“Marjorie Ellen Howard, the daughter of Mr. and Mrs. William J. Howard of Scarsdale, N.Y., was married last night…”</td><td class="ok">✓</td></tr>
+  <tr><td class="dec">2000s</td><td>Bush-era government &amp; business</td><td class="share">21%</td><td class="words">united, states, government, business, company, bush</td><td class="ex">“As the United States pressed an ambitious effort to cement Middle East peace diplomacy… Secretary of State Colin L. Powell…”</td><td class="ok">✓</td></tr>
+  <tr><td class="dec">2010s</td><td>Death notices</td><td class="share">16%</td><td class="words">wife, beloved, love, husband, survive, mother</td><td class="ex">“MOSBERG--Norman. Beloved husband of the late Libby nee Fein. Loving father of Bruce…”</td><td class="ok">✓</td></tr>
+</table>
+<p class="note">✓ = both top paragraphs match the label · ~ = label fits, but one example or some top words are off.
+Full per-decade results with every topic and examples: <code>outputs/lda_by_decade/topics_by_decade.md</code>.</p>
+</body>
+</html>

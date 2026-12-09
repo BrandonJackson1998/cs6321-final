@@ -8,7 +8,7 @@ classifier reads from.
   2. Per decade, the tokens [CLS] attends to most on average (min 20 occurrences).
 
 Outputs: outputs/attention/{examples.png, top_attended_tokens.json}
-Usage:   python src/attention_viz.py
+Usage:   python src/attention_viz.py [--ids 73001 73602 74210 75406]
 """
 import json
 from collections import defaultdict
@@ -39,6 +39,11 @@ def cls_attention(model, X, bs=256):
 
 
 def main():
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--ids", type=int, nargs="*", default=None,
+                    help="test-paragraph ids for the example heatmaps (default: first correct one per era)")
+    args = ap.parse_args()
     ckpt = torch.load(OUTPUTS / "transformer_glove/model.pt", map_location="cpu", weights_only=False)
     a, stoi, decades = ckpt["args"], ckpt["stoi"], ckpt["decades"]
     model = TransformerClassifier(len(stoi), len(decades), d_model=a["d_model"], n_heads=a["heads"], n_layers=a["layers"])
@@ -54,7 +59,10 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
 
     # 1) Example heatmaps: one correct paragraph from each era (first 25 tokens for readability).
-    picks = [next(i for i in np.where(correct & (test["decade"].values == d))[0]) for d in (1860, 1890, 1950, 2000)]
+    if args.ids:
+        picks = [int(np.where(test["id"].values == i)[0][0]) for i in args.ids]
+    else:
+        picks = [next(i for i in np.where(correct & (test["decade"].values == d))[0]) for d in (1860, 1890, 1950, 2010)]
     fig, axes = plt.subplots(len(picks), 1, figsize=(14, 1.6 * len(picks)))
     for ax, i in zip(axes, picks):
         n = min(len(toks[i]), 25)

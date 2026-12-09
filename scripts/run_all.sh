@@ -31,7 +31,7 @@ step $PY src/bilstm.py
 step $PY src/bilstm.py --embeddings random
 for c in no_dateline ner_masked style_only topic_only; do step $PY src/bilstm.py --column "$c"; done
 step $PY src/transformer.py
-step $PY src/attention_viz.py
+step $PY src/attention_viz.py --ids 73001 73602 74210 75406
 
 # Pretrained reference
 step $PY src/distilbert.py
@@ -41,4 +41,6 @@ step $PY src/retrieval_knn.py
 step $PY src/learning_curve.py --bilstm
 step $PY src/year_error_analysis.py
 step $PY src/compare_models.py
+step $PY src/slide_charts.py
+step $PY docs/slides/build_slides.py
 echo; echo "=== $(date +%H:%M:%S) done ==="

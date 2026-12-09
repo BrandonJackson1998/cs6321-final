@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Reading the Decades: CS 6321 Final Project, Brandon Jackson</title>
+<style>
+  :root { --teal:#1f6f78; --teal-dark:#164f59; --ink:#18313b; --muted:#5d6f73; --gold:#d5973f;
+          --box:#f4f9f8; --border:#b8d2d2; --paper:#fffdf8; --th:#dcebea; --row:#f7fbfa; --red:#b5473a; --green:#3d8b4f; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #2b2f31; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: var(--ink); }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.55in; position: relative; display: none; flex-direction: column;
+           background: linear-gradient(90deg, var(--teal) 0, var(--teal) 0.11in, transparent 0.11in), var(--paper); overflow: hidden; }
+  .slide.active { display: flex; }
+  @media print { html, body { background: none; } .slide { display: flex !important; page-break-after: always; break-after: page; }
+                 .fragment { visibility: visible !important; } .notes, #hud { display: none !important; } }
+  /* screen: scale slide to window */
+  @media screen { body { display: flex; align-items: center; justify-content: center; height: 100vh; overflow: hidden; }
+                  #deck { transform-origin: center center; } }
+  h1 { font-size: 34px; margin: 0 0 16px; line-height: 1.15; color: var(--teal-dark); border-bottom: 3px solid var(--gold); padding-bottom: 10px; }
+  h2 { font-size: 15px; margin: 0 0 8px; text-transform: uppercase; letter-spacing: .05em; color: var(--teal); }
+  p, li { font-size: 20px; line-height: 1.35; margin: 0; }
+  ul { margin: 6px 0 0 22px; padding: 0; } li { margin: 6px 0; }
+  .small, .small li, .small p { font-size: 16px; }
+  .tiny { font-size: 13px; color: var(--muted); }
+  .box { border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; background: var(--box); box-shadow: 0 1px 3px rgba(24,49,59,.08); }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+  .split { display: grid; grid-template-columns: 1.35fr 1fr; gap: 22px; flex: 1; min-height: 0; }
+  .split-r { display: grid; grid-template-columns: 1fr 1.35fr; gap: 22px; flex: 1; min-height: 0; }
+  .fill { flex: 1; min-height: 0; }
+  .split > .box, .split-r > .box { align-self: start; }
+  img.chart { width: 100%; max-height: 100%; object-fit: contain; display: block; }
+  .imgwrap { display: flex; align-items: center; justify-content: center; min-height: 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 17px; }
+  table.lg { font-size: 20px; } table.lg th, table.lg td { padding: 10px 12px; }
+  th, td { border: 1px solid #b8cece; padding: 6px 9px; text-align: left; vertical-align: top; }
+  th { background: var(--th); color: var(--teal-dark); }
+  tr:nth-child(even) td { background: var(--row); }
+  td.num, th.num { text-align: right; white-space: nowrap; }
+  .takeaway { margin-top: 14px; padding-top: 12px; font-size: 21px; font-weight: 600; color: var(--teal-dark); border-top: 3px solid var(--gold); }
+  .big { font-size: 44px; font-weight: 700; color: var(--teal-dark); line-height: 1.05; }
+  .stat { text-align: center; } .stat .lbl { font-size: 15px; color: var(--muted); margin-top: 4px; }
+  .pill { display: inline-block; background: var(--teal); color: #fff; padding: 3px 10px; border-radius: 4px; font-size: 13px; letter-spacing: .04em; margin-right: 6px; }
+  .pill.gold { background: var(--gold); }
+  .footer { position: absolute; bottom: 0.2in; left: 0.7in; right: 0.7in; display: flex; justify-content: space-between; font-size: 12px; color: #557075; }
+  .quote { font-family: Georgia, "Times New Roman", serif; font-size: 27px; line-height: 1.45; background: #fbf7ee; border-left: 6px solid var(--gold); padding: 22px 28px; border-radius: 6px; }
+  .reveal { font-size: 24px; margin-top: 18px; color: var(--teal-dark); }
+  .fragment { visibility: hidden; } .fragment.shown { visibility: visible; }
+  .cards { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+  .card { border: 1px solid var(--border); border-top: 6px solid var(--teal); border-radius: 8px; background: #fff; padding: 12px; }
+  .card.ref { border-top-color: var(--gold); background: #fffaf1; }
+  .card h3 { margin: 0 0 8px; font-size: 21px; color: var(--teal-dark); }
+  .card p { font-size: 17px; line-height: 1.35; }
+  .card .lec { font-size: 13px; color: var(--teal); font-weight: 700; margin-bottom: 6px; }
+  .arrow { text-align: center; font-size: 15px; color: var(--muted); margin: 8px 0 4px; letter-spacing: .1em; }
+  .timeline { display: grid; grid-template-columns: repeat(17, 1fr); gap: 4px; align-items: end; margin-top: 6px; }
+  .timeline div { text-align: center; font-size: 12px; color: var(--muted); }
+  .timeline .bar { height: 36px; border-radius: 4px; background: var(--teal); }
+  .timeline .gap { height: 36px; border-radius: 4px; background: repeating-linear-gradient(45deg, #e6e1d6, #e6e1d6 6px, #f4f1ea 6px, #f4f1ea 12px); }
+  .good { color: var(--green); font-weight: 700; } .bad { color: var(--red); font-weight: 700; }
+  .notes { display: none; position: absolute; left: 0.7in; right: 0.7in; bottom: 0.45in; background: rgba(24,49,59,.95); color: #fff; padding: 14px 18px; border-radius: 8px; font-size: 16px; line-height: 1.4; z-index: 5; }
+  body.show-notes .slide.active .notes { display: block; }
+  #hud { position: fixed; top: 8px; right: 12px; color: #9ab; font-size: 12px; transition: opacity 1s; }
+</style>
+</head>
+<body>
+<div id="deck">
+<!-- 0 TITLE ============================================================ -->
+<section class="slide">
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:center;">
+    <div class="pill gold" style="align-self:flex-start;">CS 6321 · NATURAL LANGUAGE PROCESSING · FINAL PROJECT</div>
+    <div class="big" style="font-size:72px;margin:18px 0 10px;">Reading the Decades</div>
+    <p style="font-size:30px;color:var(--teal);margin-bottom:34px;">Guessing when a <em>New York Times</em> article was written, from its language alone</p>
+    <div style="border-top:3px solid var(--gold);padding-top:18px;max-width:7.5in;">
+      <p style="font-size:24px;font-weight:700;">Brandon Jackson</p>
+      <p style="font-size:18px;color:var(--muted);margin-top:4px;">Utah Tech University · Fall 2026 · Dr. Kalyan Venugopal · December 9, 2026</p>
+    </div>
+  </div>
+  <div class="footer"><span>CS 6321 Final Project: Reading the Decades · Brandon Jackson</span><span>1</span></div>
+  <div class="notes">0:15 · Introduce yourself and the title, then go straight to the hook.</div>
+</section>
+
+<!-- 1 ============================================================ -->
+<section class="slide">
+  <h1>Guess the decade</h1>
+  <p class="small" style="color:var(--muted);margin-bottom:14px;">A real <em>New York Times</em> lead paragraph. Every number and month has been removed.</p>
+  <div class="quote">“A novel criminal offense with called for trial before Judge BEDFORD in the Court of General Sessions,
+    yesterday, two men natned JOHN LANDERS and JOHN LEVINS being charged with engaging in a prize-fight in violation of
+    the laws of the…”</div>
+  <p class="tiny" style="margin-top:6px;">Verbatim, including the archive's digitization typos (“with called”, “natned”).</p>
+  <div class="reveal fragment"><strong>1870.</strong> DistilBERT said <strong>1870s</strong> ✓ &nbsp;·&nbsp; Clues: ALL-CAPS surnames (house style), “yesterday”, a <em>prize-fight</em> in court.</div>
+  <div class="takeaway fragment">Can an NLP model learn when text was written, with no dates to read?</div>
+  <div class="footer"><span>CS 6321 Final Project: Reading the Decades · Brandon Jackson</span><span>2</span></div>
+  <div class="notes">0:35 · Ask the room for a guess (hands up: 1800s / 1900s / 2000s). Press R to reveal. The paragraph is from the test set; the typos come from the archive's digitization.</div>
+</section>
+
+<!-- 2 ============================================================ -->
+<section class="slide">
+  <h1>Goal: date a news paragraph from its language alone</h1>
+  <div class="grid2" style="margin-top:10px;">
+    <div class="box">
+      <h2>Problem &amp; motivation</h2>
+      <ul>
+        <li>Language drifts: vocabulary, spelling, tone, formatting, topics</li>
+        <li>Dating undated text helps archives, historians, provenance checks</li>
+        <li>A clean testbed to compare <strong>every model family from the course</strong> on one task</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h2>Objectives</h2>
+      <ul>
+        <li><strong>Task:</strong> 40-word NYT lead paragraph → one of <strong>14 decades</strong> (1850s–2010s)</li>
+        <li><strong>Q1:</strong> How well do n-gram, TF-IDF, BiLSTM, transformer and BERT models do?</li>
+        <li><strong>Q2 (Dr. Venugopal):</strong> do they read <em>writing style</em>, or just recognize <em>historical events &amp; topics</em>?</li>
+      </ul>
+    </div>
+  </div>
+  <div class="box" style="margin-top:16px;">
+    <h2>Expected outcome</h2>
+    <p>Well above chance (7.1%) but far from perfect. Most mistakes should land in a <em>neighboring</em> decade.</p>
+  </div>
+  <div class="takeaway" style="margin-top:auto;">If models can do this, what are they actually reading?</div>
+  <div class="footer"><span>CS 6321 Final Project: Reading the Decades · Brandon Jackson</span><span>3</span></div>
+  <div class="notes">0:30 · Two questions frame the whole talk. Q2 came from the proposal feedback, so call it out.</div>
+</section>
+
+<!-- 3 ============================================================ -->
+<section class="slide">
+  <h1>Dataset: 8 million NYT lead paragraphs, 1851–2017</h1>
+  <div class="grid3">
+    <div class="box stat"><div class="big">8.0M</div><div class="lbl">dated lead paragraphs<br>(Kaggle, from the NYT Archive API)</div></div>
+    <div class="box stat"><div class="big">14</div><div class="lbl">decade classes<br>(1906–1930 missing from the archive)</div></div>
+    <div class="box stat"><div class="big">75.6k</div><div class="lbl">paragraphs used: per decade<br>5,000 train · 200 val · 200 test</div></div>
+  </div>
+  <div class="box" style="margin-top:18px;">
+    <h2>Coverage (teal = used, hatched = gap)</h2>
+    <div class="timeline">
+      <div><div class="bar"></div>1850s</div><div><div class="bar"></div>1860s</div><div><div class="bar"></div>1870s</div>
+      <div><div class="bar"></div>1880s</div><div><div class="bar"></div>1890s</div>
+      <div><div class="gap"></div>1900s</div><div><div class="gap"></div>1910s</div><div><div class="gap"></div>1920s</div>
+      <div><div class="bar"></div>1930s</div><div><div class="bar"></div>1940s</div><div><div class="bar"></div>1950s</div>
+      <div><div class="bar"></div>1960s</div><div><div class="bar"></div>1970s</div><div><div class="bar"></div>1980s</div>
+      <div><div class="bar"></div>1990s</div><div><div class="bar"></div>2000s</div><div><div class="bar"></div>2010s</div>
+    </div>
+  </div>
+  <div class="box" style="margin-top:18px;">
+    <h2>Split strategy</h2>
+    <p>Balanced classes; <strong>one fixed test set</strong> (2,800) shared by every model; hyperparameters tuned on <strong>validation only</strong>; test scored once.</p>
+  </div>
+  <div class="grid3 small" style="margin-top:18px;">
+    <div class="box"><h2>Why NYT?</h2><p>One publication for 160+ years, so changes reflect <em>time</em>, not different outlets.</p></div>
+    <div class="box"><h2>Why lead paragraphs?</h2><p>Paragraph-length text with an exact date on every row; small enough to train on a laptop.</p></div>
+    <div class="box"><h2>Readily accessible</h2><p>Public Kaggle download (non-commercial). Pipeline rebuilds everything from the raw file.</p></div>
+  </div>
+  <div class="footer"><span>CS 6321 Final Project: Reading the Decades · Brandon Jackson</span><span>4</span></div>
+  <div class="notes">0:40 · Why this dataset: huge, clean digital text (not OCR scans), exact dates. 1900–1904 exist but only half a decade, so excluded.</div>
+</section>
+
+<!-- 4 ============================================================ -->
+<section class="slide">
+  <h1>Preparation = leak hunting</h1>
+  <p class="small" style="margin-bottom:10px;">The goal is to date the <em>language</em>, so anything that reveals the date another way has to go.</p>
+  <table class="lg">
+    <tr><th>Leak we found</th><th>Example</th><th>Fix</th></tr>
+    <tr><td>Numbers &amp; months</td><td><code>1923</code>, <code>23d Regiment</code>, <code>11am</code>, <code>Sept 3</code></td><td>→ <code>NUM</code>, <code>MONTH</code></td></tr>
+    <tr><td><strong>Paragraph length</strong></td><td>1960s ≈ 35 words vs 1990s ≈ 95: <strong>word count alone scored 16%</strong> (2.3× chance)</td><td>exactly 40 words each</td></tr>
+    <tr><td>Web-era markup</td><td><code>&lt;b&gt;</code>, <code>&amp;#8217;</code>, URLs, accents: only in 1990s+ text</td><td>BeautifulSoup, unescape, NFKD→ASCII (L2)</td></tr>
+    <tr><td>Digital typography</td><td>curly quotes “ ”, em dash —, <code>''quotes''</code> (1980s–2000s)</td><td>normalize to ASCII</td></tr>
+    <tr><td>Archive artifacts</td><td><code>LEAD:</code> prefix on 1980s paragraphs</td><td>strip</td></tr>
+  </table>
+  <div class="takeaway">Checks: zero digits / markup / non-ASCII left · zero train–val–test overlap · one shared tokenizer for all models</div>
+  <div class="footer"><span>CS 6321 Final Project: Reading the Decades · Brandon Jackson</span><span>5</span></div>
+  <div class="notes">0:40 · The length leak is the surprise: no words at all, just a count, beat chance 2×. Most of these were found by inspecting top model features and writing tests (32 unit tests).</div>
+</section>
+
+<!-- 5 ============================================================ -->
+<section class="slide">
+  <h1>Approach: one task, five generations of NLP</h1>
+  <div class="cards">
+    <div class="card"><div class="lec">LECTURE 4</div><h3>N-gram LMs</h3><p>One interpolated trigram LM per decade, built from counts. Predict the decade whose LM is <strong>least surprised</strong> (lowest perplexity).</p></div>
+    <div class="card"><div class="lec">LECTURES 3–5</div><h3>TF-IDF + LR</h3><p>Uni+bigrams, multinomial logistic regression (cross-entropy). Also <strong>cosine kNN</strong> retrieval (L3, L14).</p></div>
+    <div class="card"><div class="lec">LECTURES 7–10</div><h3>BiLSTM</h3><p>GloVe vs random embeddings, packed sequences, max+mean pooling.</p></div>
+    <div class="card"><div class="lec">LECTURES 11–12</div><h3>Transformer</h3><p><strong>Built from scratch:</strong> multi-head self-attention, positional encoding, [CLS] head.</p></div>
+    <div class="card ref"><div class="lec" style="color:var(--gold)">LECTURE 13 · REFERENCE</div><h3>DistilBERT</h3><p>Pretrained; <strong>frozen features</strong> vs <strong>fine-tuned</strong>.</p></div>
+  </div>
+  <div class="arrow">COUNTS → SPARSE VECTORS → EMBEDDINGS + RECURRENCE → ATTENTION → PRETRAINING</div>
+  <div class="grid2" style="margin-top:10px;">
+    <div class="box small"><h2>Rationale</h2><ul><li>Each model is a course milestone, so results show <em>what each idea buys</em></li><li>Same data, splits, tokenizer and metrics for all</li></ul></div>
+    <div class="box small"><h2>Analyses</h2><ul><li>Style vs. topic: retrain on 4 altered versions of the text</li><li>LDA topic trends (global + per decade), attention, learning curve</li></ul></div>
+  </div>
+  <div class="footer"><span>CS 6321 Final Project: Reading the Decades · Brandon Jackson</span><span>6</span></div>
+  <div class="notes">1:00 · Walk left to right. Emphasize that DistilBERT is the reference upper bound, not "my model". The four from-scratch families are the course story.</div>
+</section>
+
+<!-- 6 ============================================================ -->
+<section class="slide">
+  <h1>N-gram language models: best LM ≠ best classifier</h1>
+  <div class="grid2">
+    <div><table class="lg">
+      <tr><th>LM (one per decade)</th><th class="num">Val perplexity</th><th class="num">Test acc.</th></tr>
+      <tr><td>Unigram</td><td class="num">742</td><td class="num">38.8%</td></tr>
+      <tr><td>Bigram, add-1</td><td class="num">5,583</td><td class="num">43.4%</td></tr>
+      <tr><td>Bigram, interpolated</td><td class="num">323</td><td class="num">42.8%</td></tr>
+      <tr><td>Trigram, λ for accuracy</td><td class="num">311</td><td class="num">44.9%</td></tr>
+      <tr><td>Trigram, λ for perplexity</td><td class="num"><strong>289</strong></td><td class="num">44.1%</td></tr></table>
+      <p class="small" style="margin-top:10px;">Lower perplexity = better language model. Add-1 is 18× worse as an LM but still classifies well.</p></div>
+    <div class="box"><h2>Sampled from the 1860s trigram LM</h2>
+      <p style="font-family:Georgia,serif;font-size:19px;line-height:1.45;">“the new - york , from liverpool - - we give the following remarkable sketch , reproduced from the pier , foot of third - street , near secondstreet . eight or ten day's ago …”</p>
+      <h2 style="margin-top:16px;">Sampled from the 2000s trigram LM</h2>
+      <p style="font-family:Georgia,serif;font-size:19px;line-height:1.45;">“american intelligence agencies have found that investor confidence in the seven years …”</p>
+      <p class="tiny" style="margin-top:10px;">Each decade's LM writes in its own era's voice. More: <code>outputs/ngram_analysis/samples.md</code></p></div>
+  </div>
+  <div class="takeaway" style="margin-top:auto;">For classification, word <em>frequencies</em> matter most: the accuracy-tuned weights put 70% on the unigram.</div>
+  <div class="footer"><span>CS 6321 Final Project: Reading the Decades · Brandon Jackson</span><span>7</span></div>
+  <div class="notes">0:35 · The add-1 row is the punchline: its perplexity is 18× worse, yet it still classifies at 43%. Read the generated 1860s text aloud; note “new - york” again.</div>
+</section>
+
+<!-- 7 ============================================================ -->
+<section class="slide">
+  <h1>Implementation details that matter</h1>
+  <div class="split">
+    <div class="imgwrap"><img class="chart" src="../../outputs/slides/attention.png" alt="Transformer CLS attention examples"></div>
+    <div style="display:flex;flex-direction:column;gap:12px;">
+      <div class="box small"><h2>Transformer from scratch</h2><ul>
+        <li>softmax(QKᵀ/√dₖ)V, 8 heads, padding mask</li>
+        <li>Sinusoidal positions, pre-norm blocks, [CLS]</li>
+        <li>4 layers, d = 256, <strong>chosen on validation</strong> (5 configs tried)</li></ul></div>
+      <div class="box small"><h2>What [CLS] attends to</h2><ul>
+        <li>1860s: the hyphen in <strong>“New-York”</strong> (old spelling)</li>
+        <li>1950s: <strong>“today”</strong> · 2010s: <strong>“Updated |”</strong></li></ul></div>
+      <div class="box small"><h2>Evaluation</h2><ul>
+        <li>Exact decade, <strong>within ±1 decade</strong>, macro-F1</li>
+        <li><strong>Error in years</strong> (true year vs predicted decade midpoint)</li></ul></div>
+    </div>
+  </div>
+  <div class="footer"><span>CS 6321 Final Project: Reading the Decades · Brandon Jackson</span><span>8</span></div>
+  <div class="notes">1:00 · Point at the dark cells. Also mention the n-gram LM is fully hand-built (interpolation + backoff, tested to sum to 1), and the BiLSTM uses packed sequences so padding can't leak in.</div>
+</section>
+
+<!-- 8 ============================================================ -->
+<section class="slide">
+  <h1>Results: ~7× chance; pretraining wins; TF-IDF is a tough baseline</h1>
+  <div class="split">
+    <div class="imgwrap"><img class="chart" src="../../outputs/slides/model_accuracy.png" alt="Model comparison"></div>
+    <div style="display:flex;flex-direction:column;gap:10px;">
+      <table class="small">
+        <tr><th>Test (n = 2,800)</th><th class="num">Exact</th><th class="num">±1 dec.</th></tr>
+        <tr><td><em>Random guess</em></td><td class="num">7.1%</td><td class="num">19.4%</td></tr>
+        <tr><td>N-gram LM</td><td class="num">44.9%</td><td class="num">75.2%</td></tr>
+        <tr><td>TF-IDF + LR</td><td class="num">47.2%</td><td class="num">75.4%</td></tr>
+        <tr><td>BiLSTM + GloVe</td><td class="num">47.1%</td><td class="num">77.7%</td></tr>
+        <tr><td>Transformer (scratch)</td><td class="num">44.0%</td><td class="num">74.7%</td></tr>
+        <tr><td><strong>DistilBERT fine-tuned</strong></td><td class="num"><strong>52.6%</strong></td><td class="num"><strong>83.8%</strong></td></tr>
+      </table>
+      <ul class="small">
+        <li>Frozen DistilBERT + LR: <strong>42.7%</strong>, so <strong>fine-tuning adds ~10 pts</strong></li>
+        <li>Scratch transformer &lt; BiLSTM: attention needs more data</li>
+        <li>TF-IDF ties the BiLSTM on exact; BiLSTM is closer on misses</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer"><span>CS 6321 Final Project: Reading the Decades · Brandon Jackson</span><span>9</span></div>
+  <div class="notes">0:50 · Single seed: about ±1.5 points is noise, so call TF-IDF vs BiLSTM a tie. The headline is within ±1 decade, explained on the next slide.</div>
+</section>
+
+<!-- 9 ============================================================ -->
+<section class="slide">
+  <h1>Where the mistakes go: three eras</h1>
+  <div class="split-r" style="grid-template-columns: 1fr 1.25fr;">
+    <div class="box"><h2>Reading it</h2><ul>
+      <li>Rows = true decade; <strong>each row sums to 1.00</strong></li>
+      <li><strong>83% of errors</strong> stay inside an era: 1850–90s, 1930–70s, 1980–2010s</li>
+      <li>1890s → 1930s only 2.5%: adjacent classes, but 40 years apart</li>
+      <li>Easiest: 2010s (74%), 1890s (67%)</li>
+      <li>Hardest: 1960s (42%), 1990s (42%), 1970s (44%)</li></ul>
+      <p class="takeaway" style="font-size:19px;">Mistakes are mostly "right era, neighboring decade".</p></div>
+    <div class="imgwrap"><img class="chart" src="../../outputs/slides/confusion.png" alt="Confusion matrix"></div>
+  </div>
+  <div class="footer"><span>CS 6321 Final Project: Reading the Decades · Brandon Jackson</span><span>10</span></div>
+  <div class="notes">0:30 · Point at the three diagonal blocks (eras). The 1890s and 1930s are next to each other in the class list but 40 years apart, and they are rarely confused.</div>
+</section>
+
+<!-- 10 ============================================================ -->
+<section class="slide">
+  <h1>How close are the guesses?</h1>
+  <div class="split">
+    <div class="imgwrap"><img class="chart" src="../../outputs/slides/tolerance.png" alt="Tolerance curve"></div>
+    <div class="box"><h2>Within ±k decades</h2>
+      <table><tr><th></th><th class="num">exact</th><th class="num">±1</th><th class="num">±2</th></tr>
+      <tr><td>Random</td><td class="num">7.1%</td><td class="num">19.4%</td><td class="num">29.6%</td></tr>
+      <tr><td>TF-IDF + LR</td><td class="num">47.2%</td><td class="num">75.4%</td><td class="num">86.7%</td></tr>
+      <tr><td>BiLSTM</td><td class="num">47.1%</td><td class="num">77.7%</td><td class="num">88.5%</td></tr>
+      <tr><td>DistilBERT</td><td class="num">52.6%</td><td class="num">83.8%</td><td class="num">93.8%</td></tr></table>
+      <p class="tiny" style="margin-top:8px;">Distance uses real years: 1890s → 1930s counts as 4 decades.</p>
+      <p style="margin-top:12px;">Even the simplest model is within two decades <strong>87%</strong> of the time; random guessing manages <strong>30%</strong>.</p></div>
+  </div>
+  <div class="footer"><span>CS 6321 Final Project: Reading the Decades · Brandon Jackson</span><span>11</span></div>
+  <div class="notes">0:25 · Every model is far above the dashed random line at every tolerance. ±2 decades: DistilBERT 94% vs random 30%.</div>
+</section>
+
+<!-- 11 ============================================================ -->
+<section class="slide">
+  <h1>How wrong is "wrong"? Median error: 4.5 years</h1>
+  <div class="split">
+    <div class="imgwrap"><img class="chart" src="../../outputs/slides/boundary_effect.png" alt="Decade boundary effect"></div>
+    <div style="display:flex;flex-direction:column;gap:12px;">
+      <div class="box"><h2>DistilBERT, in years</h2>
+        <p><span class="big" style="font-size:36px;">73%</span>&nbsp; within 10 years</p>
+        <p><span class="big" style="font-size:36px;">90%</span>&nbsp; within 20 years</p></div>
+      <div class="box small"><h2>Decade edges blur</h2><ul>
+        <li>Years ending in <strong>0</strong> → guessed as the <em>previous</em> decade <strong>28%</strong></li>
+        <li>Years ending in <strong>9</strong> → the <em>next</em> decade <strong>28%</strong></li>
+        <li>Mid-decade years are most accurate (55–58%)</li></ul></div>
+    </div>
+  </div>
+  <div class="takeaway">Models learn a smooth timeline, and decades are artificial cut-offs. So ±1 decade is the fair headline.</div>
+  <div class="footer"><span>CS 6321 Final Project: Reading the Decades · Brandon Jackson</span><span>12</span></div>
+  <div class="notes">0:45 · Models are trained on the decade, but each paragraph keeps its exact year, so error is measured in years. A 1959 paragraph called "1960s" is about 5 years off, not "a decade wrong".</div>
+</section>
+
+<!-- 12 ============================================================ -->
+<section class="slide">
+  <h1>Style or topic? Formatting matters more than famous names</h1>
+  <div class="split">
+    <div class="imgwrap"><img class="chart" src="../../outputs/slides/style_vs_topic.png" alt="Style vs topic"></div>
+    <div style="display:flex;flex-direction:column;gap:12px;">
+      <div class="box small"><h2>Retrain on altered text</h2><ul>
+        <li>Remove the opening <strong>dateline</strong> (<code>WASHINGTON, MONTH NUM.--</code>): <span class="bad">−3.5 to −4.4</span></li>
+        <li>Mask all <strong>people/places/orgs</strong> (NER): <span class="bad">−2.7 to −3.0</span></li>
+        <li><strong>Style only</strong> rises with model power: 36 → 39 → 42%</li>
+        <li><strong>Topic only</strong> is flat ≈ 42% for every model</li></ul></div>
+      <div class="box small"><h2>Supporting evidence</h2><ul>
+        <li>L1 cleanup <em>hurts</em>: no punctuation <span class="bad">−3.3</span>, no stopwords <span class="bad">−1.3</span></li>
+        <li>LDA topic mix alone: only <strong>13.9%</strong></li></ul></div>
+    </div>
+  </div>
+  <div class="takeaway">Models aren't mainly memorizing presidents and wars. They read how the paper wrote.</div>
+  <div class="footer"><span>CS 6321 Final Project: Reading the Decades · Brandon Jackson</span><span>13</span></div>
+  <div class="notes">0:50 · This answers Q2. Style-only = nouns/verbs/adjectives replaced by POS tags; topic-only = nouns only. Pretraining's advantage vanishes on topic-only text, since chopped-up text isn't English.</div>
+</section>
+
+<!-- 13 ============================================================ -->
+<section class="slide">
+  <h1>Textbook preprocessing hurts here (Lecture 1)</h1>
+  <div class="split">
+    <div class="imgwrap"><img class="chart" src="../../outputs/slides/ablation.png" alt="Preprocessing ablation"></div>
+    <div class="box"><h2>Why it matters</h2><ul>
+      <li>Lecture 1's standard cleanup assumes punctuation and stopwords are noise</li>
+      <li>Here they <em>are</em> the signal: <strong>style</strong></li>
+      <li>Merging word forms (stemming, lemmas) slightly helps: more training examples per word</li></ul></div>
+  </div>
+  <div class="footer"><span>CS 6321 Final Project: Reading the Decades · Brandon Jackson</span><span>14</span></div>
+  <div class="notes">0:25 · The standard Lecture 1 cleanup removes the very signal we need: punctuation and stopwords are style. Stemming slightly helps.</div>
+</section>
+
+<!-- 14 ============================================================ -->
+<section class="slide">
+  <h1>What the news covered: LDA topics (Lecture 6)</h1>
+  <div class="split" style="grid-template-columns: 1.85fr 1fr;">
+    <div class="imgwrap"><img class="chart" src="../../outputs/slides/lda_heatmap.png" alt="LDA topic heatmap"></div>
+    <div class="box"><h2>We ran LDA two ways</h2>
+      <ul>
+        <li><strong>Global LDA (chart) → long-term trends</strong><br><span style="color:var(--muted);font-size:17px;">local city news fades after the 1800s; death notices rise from the 1990s</span></li>
+        <li><strong>Per-decade LDA (one model per decade) → each decade's own themes</strong><br><span style="color:var(--muted);font-size:17px;">1930s stock markets · 1940s post-war diplomacy · 1990s weddings</span></li>
+      </ul>
+      <p class="tiny" style="margin-top:10px;">Topic names checked against each topic's top paragraphs.</p></div>
+  </div>
+  <div class="takeaway">Topics shift across eras, but the topic mix alone predicts only 14%: broad subjects recur in every era.</div>
+  <div class="footer"><span>CS 6321 Final Project: Reading the Decades · Brandon Jackson</span><span>15</span></div>
+  <div class="notes">0:35 · "We ran LDA two ways to see if anything popped up: the global model shows long-term trends, the per-decade models show each decade's own themes, as expected." Then: topics shift across eras, but the topic mix alone predicts only 14%: broad subjects recur in every era. Labels were checked against real paragraphs (three topics are mixtures).</div>
+</section>
+
+<!-- 15 ============================================================ -->
+<section class="slide">
+  <h1>Why only ~50% exact, and challenges along the way</h1>
+  <div class="split">
+    <div class="imgwrap"><img class="chart" src="../../outputs/slides/learning_curve.png" alt="Learning curve"></div>
+    <div style="display:flex;flex-direction:column;gap:12px;">
+      <div class="box small"><h2>Why ~50%</h2><ul>
+        <li><strong>Data-limited:</strong> 35% → 49% from 500 → 7,000 per decade, still rising</li>
+        <li>14 classes; neighbors overlap; many paragraphs are timeless</li>
+        <li>Easy clues removed on purpose; only 40 words</li></ul></div>
+      <div class="box small"><h2>Challenges &amp; lessons</h2><ul>
+        <li>Leaks kept appearing (length, markup, <code>Sept 3</code>)</li>
+        <li>LDA top words mislead: “daughter” is only 32% death notices</li>
+        <li>Single seed ≈ ±1.5 pts; DistilBERT 20 min/run on a laptop</li></ul></div>
+    </div>
+  </div>
+  <div class="footer"><span>CS 6321 Final Project: Reading the Decades · Brandon Jackson</span><span>16</span></div>
+  <div class="notes">0:40 · Same 2,800 test paragraphs at every training size. 7,000/decade is the most the 2010s can supply with 40-word paragraphs. Negative results: the scratch transformer and frozen BERT both lost to TF-IDF.</div>
+</section>
+
+<!-- 16 ============================================================ -->
+<section class="slide">
+  <h1>Conclusion &amp; next steps</h1>
+  <div class="grid3" style="margin-top:10px;">
+    <div class="box"><h2>Accomplished</h2><ul>
+      <li>Leak-controlled dataset + pipeline (32 tests, one-command rerun)</li>
+      <li>5 model families + DistilBERT reference</li>
+      <li>Style-vs-topic, LDA, attention, error-in-years analyses</li></ul></div>
+    <div class="box"><h2>Lessons learned</h2><ul>
+      <li>Leaks hide in formatting, not just dates</li>
+      <li>Strong simple baselines (TF-IDF) are hard to beat</li>
+      <li>Check topic labels against real examples</li>
+      <li>Pick the metric that fits the task (±1, years)</li></ul></div>
+    <div class="box"><h2>Next steps</h2><ul>
+      <li>More data (8M available), multiple seeds</li>
+      <li>Predict the <em>year</em> (regression / ordinal loss)</li>
+      <li>Larger pretrained models (RoBERTa / DeBERTa)</li>
+      <li>Per-era word embeddings (meaning change)</li></ul></div>
+  </div>
+  <div class="takeaway" style="margin-top:auto;">With every date clue gone, models place a paragraph within ~5 years (median), mostly by reading writing style and formatting conventions.</div>
+  <p class="tiny" style="margin-top:6px;">Code &amp; results: github.com/BrandonJackson1998/cs6321-final</p>
+  <div class="footer"><span>CS 6321 Final Project: Reading the Decades · Brandon Jackson</span><span>17</span></div>
+  <div class="notes">0:45 · End on the takeaway sentence, then open Q&A. Code: github.com/BrandonJackson1998/cs6321-final</div>
+</section>
+
+<!-- 17 ============================================================ -->
+<section class="slide">
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;">
+    <div class="big" style="font-size:96px;margin-bottom:28px;">Questions?</div>
+    <p class="small" style="margin-top:26px;color:var(--muted);">Code, data pipeline and results: github.com/BrandonJackson1998/cs6321-final</p>
+  </div>
+<div class="footer"><span>CS 6321 Final Project: Reading the Decades · Brandon Jackson</span><span>18</span></div>
+  <div class="notes">Q&amp;A (4:00). Prep answers are in presentation_script.md.</div>
+</section>
+</div>
+<div id="hud">← → navigate · R reveal · N notes · F fullscreen</div>
+<script>
+  const slides = [...document.querySelectorAll('.slide')];
+  let i = Math.max(0, Math.min(slides.length - 1, parseInt(location.hash.slice(1) || '1') - 1));
+  const deck = document.getElementById('deck');
+  function fit() {
+    const w = slides[0].offsetWidth || 1280, h = slides[0].offsetHeight || 720;
+    deck.style.transform = `scale(${Math.min(innerWidth / w, innerHeight / h)})`;
+  }
+  function show(n) {
+    slides[i].classList.remove('active'); i = Math.max(0, Math.min(slides.length - 1, n));
+    slides[i].classList.add('active'); history.replaceState(null, '', '#' + (i + 1)); fit();
+  }
+  function next() {
+    const hidden = slides[i].querySelector('.fragment:not(.shown)');
+    if (hidden) hidden.classList.add('shown'); else show(i + 1);
+  }
+  document.addEventListener('keydown', e => {
+    if (['ArrowRight', 'PageDown', ' ', 'Enter'].includes(e.key)) { e.preventDefault(); next(); }
+    else if (['ArrowLeft', 'PageUp', 'Backspace'].includes(e.key)) { e.preventDefault(); show(i - 1); }
+    else if (e.key === 'r' || e.key === 'R') slides[i].querySelectorAll('.fragment').forEach(f => f.classList.add('shown'));
+    else if (e.key === 'n' || e.key === 'N') document.body.classList.toggle('show-notes');
+    else if (e.key === 'f' || e.key === 'F') document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
+    else if (e.key === 'Home') show(0); else if (e.key === 'End') show(slides.length - 1);
+  });
+  document.addEventListener('click', e => { if (!e.target.closest('a')) next(); });
+  addEventListener('resize', fit);
+  slides[i].classList.add('active'); fit();
+  setTimeout(() => { document.getElementById('hud').style.opacity = 0; }, 4000);
+</script>
+</body>
+</html>

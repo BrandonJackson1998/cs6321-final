@@ -42,12 +42,12 @@ def save_results(model_name: str, metrics: dict, y_true, y_pred, labels) -> Path
     ax.set_yticks(range(len(labels)), names)
     ax.set_xlabel("Predicted decade")
     ax.set_ylabel("True decade")
-    ax.set_title(f"{model_name}: accuracy {metrics['test']['accuracy']:.1%}")
+    ax.set_title(f"{model_name}: accuracy {metrics['test']['accuracy']:.1%}\n"
+                 "rows = true decade (each row sums to 1.00)", fontsize=10)
     for i in range(len(labels)):
         for j in range(len(labels)):
-            if cm[i, j] >= 0.05:
-                ax.text(j, i, f"{cm[i, j]:.2f}", ha="center", va="center",
-                        fontsize=7, color="white" if cm[i, j] > 0.5 else "black")
+            ax.text(j, i, f"{cm[i, j]:.2f}", ha="center", va="center", fontsize=6.5,
+                    color="white" if cm[i, j] > 0.5 else ("black" if cm[i, j] >= 0.005 else "#b0b0b0"))
     fig.colorbar(im, ax=ax, fraction=0.046)
     fig.tight_layout()
     fig.savefig(out / "confusion_matrix.png", dpi=150)

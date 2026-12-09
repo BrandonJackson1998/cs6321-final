@@ -49,6 +49,12 @@ def lemma_tokens(texts):
 
 
 def main():
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--plot-only", action="store_true", help="redraw the chart from results.json")
+    if ap.parse_args().plot_only:
+        out = OUTPUTS / "preprocessing_ablation"
+        return plot(json.loads((out / "results.json").read_text()), out)
     train, val, test, _ = load_splits()
     splits = {"train": train, "val": val, "test": test}
     toks = {k: [tokenize(t) for t in df["text"]] for k, df in splits.items()}
@@ -72,16 +78,21 @@ def main():
                         "test": score(test["decade"], best[1].predict(vec.transform(docs["test"])))}
         print(f"{label:45s} acc={results[key]['test']['accuracy']:.3f}  vocab={results[key]['vocab']:,}", flush=True)
     (out / "results.json").write_text(json.dumps(results, indent=2))
+    plot(results, out)
 
+
+def plot(results, out):
     fig, ax = plt.subplots(figsize=(8, 4))
     labels = [v["label"] for v in results.values()]
     accs = [v["test"]["accuracy"] for v in results.values()]
-    bars = ax.barh(labels, accs, color=["#4c72b0"] + ["#c44e52"] * (len(accs) - 1))
+    base = accs[0]
+    bars = ax.barh(labels, accs, color=["#4c72b0"] + ["#55a868" if a >= base else "#c44e52" for a in accs[1:]])
     ax.bar_label(bars, labels=[f"{a:.1%}" for a in accs], padding=3)
     ax.invert_yaxis()
     ax.set_xlim(0, max(accs) * 1.2)
     ax.set_xlabel("Test accuracy (TF-IDF + LR)")
-    ax.set_title("Lecture 1 preprocessing steps remove decade signal")
+    ax.set_title("Lecture 1 cleanup: removing punctuation/stopwords hurts (red), stemming helps (green)")
+    ax.axvline(base, ls=":", color="gray")
     fig.tight_layout()
     fig.savefig(out / "ablation.png", dpi=150)
 

@@ -121,7 +121,7 @@ Findings:
 | Punctuation removed | 43.9% |
 | Stopwords removed | 45.9% |
 | Porter stemming | 47.9% |
-| spaCy lemmatization | 47.7% |
+| spaCy lemmatization | 47.8% |
 | Full L1 pipeline (no punctuation, no stopwords, lemmas) | 44.3% |
 
 The "standard" cleanup removes exactly the signal that dates a text: punctuation and function words
@@ -137,12 +137,12 @@ each topic's highest-scoring paragraphs** (`outputs/lda/topic_examples.md`):
 |---|---|---|
 | T2 die, late, daughter, son, wife | Paid death notices | 1990s–2010s (≈1.7× average by the 2010s) |
 | T5 street, morning, church, police | Local city news (assaults, fires, church events) | 1850s–1880s |
-| T7 island, arrive, railroad, line | Shipping and railroad accidents/arrivals | 1850s–1880s |
+| T7 island, arrive, railroad, line | Transportation: ships and trains (accidents, arrivals) | 1850s–1880s |
 | T3 court, judge, supreme, trial | Courts | 1870s–1880s |
 | T9 company, bank, stock, market | Business and economy | 1930s–1950s |
 | T4 united, president, government, war | International diplomacy | 1940s–1950s |
 | T8 net, share, earn, loss | "COMPANY REPORTS" earnings tables (a column *format*) | 1980s |
-| T0 / T1 / T6 | Mixed: 1860s produce-receipt lists + committees; letters/arts/weddings; sports + reviews | — |
+| T0 / T1 / T6 | Mixed: committees + 1860s market reports ("produce" = farm commodities: flour, grain); letters/arts/weddings; sports + reviews | — |
 
 Top words can mislead: "daughter" appears in 1,533 paragraphs but only 32% are death notices (most are
 wedding announcements). LDA groups words that co-occur, and daughter + son + wife together is 93% death notices.
@@ -150,10 +150,11 @@ A classifier on the 10-topic mixture alone scores only **13.9%**. Broad subjects
 decade signal is in specific words and phrasing, not in what the news covers.
 
 **Per-decade topics (`src/lda_by_decade.py`).** A separate LDA per decade (k from {6, 8, 10} by coherence)
-shows each era in its own terms (`outputs/lda_by_decade/topics_by_decade.md`): Congress and conventions
-(1860s), railroads (1880s–90s), stock prices (1930s), US government and foreign affairs plus labor unions (1940s),
-Eisenhower/Nixon (1950s–60s), the Soviet Union (1970s–80s), Obama (2000s), and death notices ("beloved",
-"survive") in the 1990s and 2010s. Per-decade topics are not comparable across decades; the global model is.
+shows each era in its own terms (`outputs/lda_by_decade/topics_by_decade.md`, verified table:
+`docs/slides/per_decade_topics.html`): letters to the editor (1850s), government resolutions (1860s), police court (1880s),
+party conventions (1890s), stock and commodity markets (1930s), wartime diplomacy (1940s), Eisenhower-era politics (1950s),
+presidential campaigns and world leaders (1980s), wedding announcements (1990s), Bush-era government and business (2000s), and
+death notices (2010s). Names were checked against each topic's two highest-scoring paragraphs. Per-decade topics are not comparable across decades; the global model is.
 
 ### N-gram order and smoothing (`src/ngram_analysis.py`, Lecture 4)
 
@@ -218,6 +219,11 @@ Years ending in 0 drift back to the previous decade (28%), and years ending in 9
 Mid-decade years are most accurate. The models learn a smooth timeline, and decade boundaries are
 artificial cut-offs, which is why within ±1 decade is the fairer headline number.
 
+## Presentation
+`docs/slides/Reading_the_Decades_Jackson.html` is a self-contained deck (open in a browser: **F** fullscreen,
+**→/←** navigate, **R** reveal, **N** speaker notes; Print → Save as PDF for a one-slide-per-page PDF).
+Speaker script with timings: `docs/slides/presentation_script.md`. Rebuild: `python src/slide_charts.py && python docs/slides/build_slides.py`.
+
 ## Setup and reproduction
 
 ```bash
@@ -238,7 +244,7 @@ unreachable) and extract `glove.6B.100d.txt` into `data/raw/glove/`.
 src/            data pipeline, models, analyses (each script has a usage docstring)
 tests/          unit tests
 scripts/        run_all.sh
-docs/           proposal, presentation blueprint
+docs/           proposal, presentation blueprint, slides/ (HTML deck, speaker script, build script)
 data/           raw + processed data (git-ignored, rebuilt by the scripts)
 outputs/        metrics.json, confusion matrices, predictions and charts per experiment
 ```
